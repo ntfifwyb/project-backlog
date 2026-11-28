@@ -40,8 +40,9 @@ to put on a CV.
 
 - A website served on the user's own domain.
 - Sections the user listed: projects, skills, contact, hobbies, blog, "..." (list not final).
-- Projects shown in a creative way: the user "was thinking of a globe. I don't know. I need
-  something creative." (concept still open).
+- Projects shown in a creative way, using two concepts the user picked: a tesseract (groups
+  are the cells of a rotating 4D hypercube) and a decompressor (text starts squashed and
+  decompresses as you scroll or hover).
 
 ### Later
 
@@ -59,13 +60,15 @@ to put on a CV.
 
 - Separate from the GitHub profile README project (`ntfifwyb/ntfifwyb`).
 - MVP success = live on the domain and linked from the CV.
+- Creative concept: tesseract + decompressor (concepts 5 and 6 below).
 
 ## Open questions *
 
 - [x] Main job of the site? → Projects, skills, contact, hobbies, blog, "..." (more than a
       project showcase).
 - [x] Success criterion? → Live on the domain and linked from the CV.
-- [ ] Creative concept for showing projects (a globe was the starting thought)? Options
+- [x] Creative concept for showing projects (a globe was the starting thought)? →
+      5 and 6: tesseract + decompressor (user, 2026-11-28). How they combine is open. Options
       Claude suggested on 2026-11-28, from the user's repos and workflow:
       1. Two-hemisphere globe: the profile README's split made 3D (Development / Research
          hemispheres, AI as the core); groups are regions, projects are cities; empty
@@ -107,3 +110,4 @@ to put on a CV.
 - 2026-11-28: round 1 answers (sections, creative project view, live + linked, domain later).
 - 2026-11-28: concept options added (user asked for creative alternatives).
 - 2026-11-28: user narrowed concepts to 1, 3, 5, 6, 7.
+- 2026-11-28: concept chosen: tesseract + decompressor.
