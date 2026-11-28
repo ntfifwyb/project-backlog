@@ -44,11 +44,12 @@ to put on a CV.
   projects. It must stay a tesseract even as project categories grow (user).
 
 - A plain text list of all projects.
-- Pages for skills, hobbies, contact (blog per open question).
+- Pages for skills, hobbies, contact.
 
 ### Later
 
 - Time axis: rotating through the 4th dimension shows the portfolio at past dates.
+- Blog.
 
 ### Not doing
 
@@ -71,8 +72,11 @@ to put on a CV.
   blog and contact live outside the tesseract, on normal pages.
 - Starting areas (merged from the profile README's groups): Learning (Anki, Pedagogy),
   Building (Tools, Optimization), Play (Games), Society (Entrepreneurship, Bureaucracy),
-  Research (ML, Math), Security (coming soon). That is six; the seventh is open.
+  Research (ML, Math), Security (coming soon), and Workflow (the Claude toolkit: backlog,
+  handoff, autopilot, local-ci — how the user builds, shown as a project).
 - A plain text list of all projects sits next to the tesseract.
+- Look: monochrome, white wireframe on true black (#000), greys only.
+- Hosting: Cloudflare Pages (static, free).
 
 ## Open questions *
 
@@ -121,7 +125,10 @@ to put on a CV.
       Security).
 - [x] Time axis in the MVP? → Later.
 - [x] Plain project list next to the tesseract? → Yes.
-- [ ] Seventh project area (the outer cube is a project area, but only six were merged)?
+- [x] Seventh project area? → Workflow (the Claude toolkit).
+- [x] Look and feel? → Monochrome, true black.
+- [x] Blog in the MVP? → Later.
+- [x] Hosting? → Cloudflare Pages.
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -147,3 +154,4 @@ to put on a CV.
 - 2026-11-28: concept chosen: tesseract; scaling options added.
 - 2026-11-28: scaling chosen: recursive tesseract with time axis.
 - 2026-11-28: round answers (outer cube is a project area, merged six, time axis later, plain list).
+- 2026-11-28: round answers (Workflow area, monochrome, blog later, Cloudflare Pages).
