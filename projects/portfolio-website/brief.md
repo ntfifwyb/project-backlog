@@ -31,13 +31,17 @@ to put on a CV.
 
 ## Success criteria *
 
-- [ ] 
+- [ ] When someone opens the user's domain, the site loads over HTTPS, and that link is on
+      the user's CV.
 
 ## Scope *
 
 ### Must (MVP)
 
 - A website served on the user's own domain.
+- Sections the user listed: projects, skills, contact, hobbies, blog, "..." (list not final).
+- Projects shown in a creative way: the user "was thinking of a globe. I don't know. I need
+  something creative." (concept still open).
 
 ### Later
 
@@ -54,10 +58,15 @@ to put on a CV.
 ## Decided
 
 - Separate from the GitHub profile README project (`ntfifwyb/ntfifwyb`).
+- MVP success = live on the domain and linked from the CV.
 
 ## Open questions *
 
-- [ ] 
+- [x] Main job of the site? → Projects, skills, contact, hobbies, blog, "..." (more than a
+      project showcase).
+- [x] Success criterion? → Live on the domain and linked from the CV.
+- [ ] Creative concept for showing projects (a globe was the starting thought)?
+- [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
 
@@ -74,3 +83,4 @@ to put on a CV.
 ## Log
 
 - 2026-11-28: created. Anthropic rules check: allowed (a personal portfolio site raises nothing under the Usage Policy or Consumer Terms).
+- 2026-11-28: round 1 answers (sections, creative project view, live + linked, domain later).
