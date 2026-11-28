@@ -43,9 +43,12 @@ to put on a CV.
 - Projects shown as a tesseract: a rotating 4D hypercube whose structure organises the
   projects. It must stay a tesseract even as project categories grow (user).
 
+- A plain text list of all projects.
+- Pages for skills, hobbies, contact (blog per open question).
+
 ### Later
 
-- 
+- Time axis: rotating through the 4th dimension shows the portfolio at past dates.
 
 ### Not doing
 
@@ -62,7 +65,14 @@ to put on a CV.
 - Creative concept: the tesseract. It stays a tesseract as categories grow.
 - Growth: recursive. 8 top cells, AI is the inner cube; opening a cell zooms into a
   tesseract of its own (groups, then projects).
-- Time is a 4th-axis feature: rotating through w shows the portfolio at past dates.
+- Time is a 4th-axis feature: rotating through w shows the portfolio at past dates. Later,
+  not MVP.
+- All 7 non-AI top cells (outer cube + 6 side cells) are project areas. Skills, hobbies,
+  blog and contact live outside the tesseract, on normal pages.
+- Starting areas (merged from the profile README's groups): Learning (Anki, Pedagogy),
+  Building (Tools, Optimization), Play (Games), Society (Entrepreneurship, Bureaucracy),
+  Research (ML, Math), Security (coming soon). That is six; the seventh is open.
+- A plain text list of all projects sits next to the tesseract.
 
 ## Open questions *
 
@@ -106,6 +116,12 @@ to put on a CV.
          behind takes the next group's label.
       e. Time as the 4th axis: rotating through w moves through dates, showing the
          portfolio as it was.
+- [x] What is the outer cube? → A project area (all 7 non-AI cells are project areas).
+- [x] Starting areas? → The merged six (Learning, Building, Play, Society, Research,
+      Security).
+- [x] Time axis in the MVP? → Later.
+- [x] Plain project list next to the tesseract? → Yes.
+- [ ] Seventh project area (the outer cube is a project area, but only six were merged)?
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -130,3 +146,4 @@ to put on a CV.
 - 2026-11-28: correction: concept is 5 or 6, not both; choice reopened.
 - 2026-11-28: concept chosen: tesseract; scaling options added.
 - 2026-11-28: scaling chosen: recursive tesseract with time axis.
+- 2026-11-28: round answers (outer cube is a project area, merged six, time axis later, plain list).
