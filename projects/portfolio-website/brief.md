@@ -1,12 +1,12 @@
 ---
 title: Portfolio Website
-status: idea
+status: ready
 created: 2026-11-28
 updated: 2026-11-28
 owner: ntfifwyb
 repo:
 tags: [portfolio, website]
-stack: []
+stack: [javascript, cloudflare-pages]
 effort:
 priority:
 ---
@@ -39,10 +39,10 @@ to put on a CV.
 ### Must (MVP)
 
 - A website served on the user's own domain.
-- Sections the user listed: projects, skills, contact, hobbies, blog, "..." (list not final).
+- Sections the user listed: projects, skills, contact, hobbies, blog, "..." (blog is
+  Later; list not final).
 - Projects shown as a tesseract: a rotating 4D hypercube whose structure organises the
   projects. It must stay a tesseract even as project categories grow (user).
-
 - A plain text list of all projects.
 - Pages for skills, hobbies, contact.
 - Hover previews (screenshot, video) for every project.
@@ -60,7 +60,11 @@ to put on a CV.
 
 ## Constraints
 
-- Development costs $0 (workspace rule); paying for a domain or hosting is the user's decision.
+- Development costs $0 (workspace rule); paying for a domain is the user's decision.
+- Anthropic's rules (checked 2026-11-28): allowed. A personal portfolio of the user's own
+  work; no Anthropic logos or implied endorsement.
+- If the repo is public: nothing private (paths, emails beyond the chosen contact, private repo
+  internals) in previews or descriptions.
 
 ## Decided
 
@@ -87,6 +91,11 @@ to put on a CV.
 - Analytics: Cloudflare Web Analytics (cookieless).
 - Languages: English, Spanish, German, Esperanto, chosen with "a toggle or dropdown".
   English is the source; Claude drafts the translations and the user reviews them.
+- Domain: the site goes live on the free *.pages.dev URL first; the user buys a domain
+  before it goes on the CV (the first session suggests names).
+- Skills: Claude drafts them from the repos' stacks; the user edits. Hobbies come from
+  the user (the skills option said "Hobbies still from you").
+- Licence: MIT for the code; texts, screenshots and videos all rights reserved.
 - Project data: one hand-edited file (areas, projects, dates, previews).
 - The tesseract is hand-written: plain JS doing the 4D rotation and projection, no 3D
   library.
@@ -151,15 +160,24 @@ to put on a CV.
 - [x] Who writes the translations? → Claude drafts, the user reviews.
 - [x] Where does the project list come from? → One hand-edited file.
 - [x] How is the tesseract drawn? → Hand-written JS, no library.
-- [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
+- [x] Which domain? → *.pages.dev until the user buys one; the first session suggests
+      names.
+- [x] Skills, hobbies, contact content? → Claude drafts from the repos; the user edits.
+- [x] Licence? → MIT code, content reserved.
+- [x] First session? → A live spinning tesseract.
 
 ## Risks and unknowns
 
-- 
+- A 4D wireframe is hard to read for some visitors; the plain list is the safety net.
+- Previews of private projects can leak what's private; check each screenshot/video.
+- Four languages multiply every text change; translations need the user's review.
+- Recursive zoom on phones (small screens, touch drag vs page scroll) needs early testing.
 
 ## First session
 
-- 
+- A live spinning tesseract: hand-written 4D wireframe, AI as the inner cube and the 7
+  areas as the other cells, slow auto-spin, drag to rotate, deployed to *.pages.dev.
+- Suggest domain names for the user to choose from.
 
 ## References
 
@@ -179,3 +197,5 @@ to put on a CV.
 - 2026-11-28: round answers (Workflow area, monochrome, blog later, Cloudflare Pages).
 - 2026-11-28: round answers (drag + auto-spin, private hover previews, Cloudflare analytics, 4 languages).
 - 2026-11-28: round answers (previews for all, Claude-drafted translations, hand-edited data, no 3D library).
+- 2026-11-28: round answers (pages.dev first, Claude-drafted skills, MIT/content reserved, first session = live tesseract).
+- 2026-11-28: idea → ready
