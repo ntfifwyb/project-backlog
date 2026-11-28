@@ -65,7 +65,23 @@ to put on a CV.
 - [x] Main job of the site? → Projects, skills, contact, hobbies, blog, "..." (more than a
       project showcase).
 - [x] Success criterion? → Live on the domain and linked from the CV.
-- [ ] Creative concept for showing projects (a globe was the starting thought)?
+- [ ] Creative concept for showing projects (a globe was the starting thought)? Options
+      Claude suggested on 2026-11-28, from the user's repos and workflow:
+      1. Two-hemisphere globe: the profile README's split made 3D (Development / Research
+         hemispheres, AI as the core); groups are regions, projects are cities; empty
+         areas stay unmapped until a project lands there.
+      2. Ant colony: projects are chambers in a live nest; ants (the sessions) carry work
+         between them; the nest grows as projects start (ties to antclny).
+      3. The factory: the site is the idea → brief → repo → shipped pipeline itself, fed
+         by real backlog/devstats numbers; at night it shows the autopilot queue running.
+      4. Mineral cabinet: each project is a specimen with a museum label (Latin names,
+         dates, "found in"), drawers per group (ties to real-world-ores).
+      5. Tesseract: groups are the cells of a 4D hypercube you rotate to bring forward
+         (ties to higher-dimensions).
+      6. Decompressor: everything starts squashed (cmprssd, ntfifwyb) and decompresses
+         as you scroll or hover; the whole site fits in a few KB.
+      7. Living spider web: the README's web made physical; strands tremble on hover, new
+         projects get spun in.
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -84,3 +100,4 @@ to put on a CV.
 
 - 2026-11-28: created. Anthropic rules check: allowed (a personal portfolio site raises nothing under the Usage Policy or Consumer Terms).
 - 2026-11-28: round 1 answers (sections, creative project view, live + linked, domain later).
+- 2026-11-28: concept options added (user asked for creative alternatives).
