@@ -45,7 +45,7 @@ to put on a CV.
 
 - A plain text list of all projects.
 - Pages for skills, hobbies, contact.
-- Hover previews (screenshot, video) for private projects.
+- Hover previews (screenshot, video) for every project.
 - Four languages (English, Spanish, German, Esperanto) with a language switch.
 - Cloudflare Web Analytics.
 
@@ -82,10 +82,14 @@ to put on a CV.
 - Hosting: Cloudflare Pages (static, free).
 - Rotation: slow auto-spin until touched; drag rotates (mouse and touch); click a cell to
   open it.
-- Private projects are shown; hovering one shows a preview of it ("a screenshot, video,
-  and whatnot") instead of a repo link.
+- Every project shows a preview on hover ("a screenshot, video, and whatnot"). Private
+  projects are shown with the preview and no repo link; public ones also link out.
 - Analytics: Cloudflare Web Analytics (cookieless).
 - Languages: English, Spanish, German, Esperanto, chosen with "a toggle or dropdown".
+  English is the source; Claude drafts the translations and the user reviews them.
+- Project data: one hand-edited file (areas, projects, dates, previews).
+- The tesseract is hand-written: plain JS doing the 4D rotation and projection, no 3D
+  library.
 
 ## Open questions *
 
@@ -143,7 +147,10 @@ to put on a CV.
       whatnot").
 - [x] Analytics? → Cloudflare Web Analytics.
 - [x] Languages? → English, Spanish, German, Esperanto, with a toggle or dropdown.
-- [ ] Do public projects get the hover preview too, or only private ones?
+- [x] Do public projects get the hover preview too? → Yes, all projects.
+- [x] Who writes the translations? → Claude drafts, the user reviews.
+- [x] Where does the project list come from? → One hand-edited file.
+- [x] How is the tesseract drawn? → Hand-written JS, no library.
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -171,3 +178,4 @@ to put on a CV.
 - 2026-11-28: round answers (outer cube is a project area, merged six, time axis later, plain list).
 - 2026-11-28: round answers (Workflow area, monochrome, blog later, Cloudflare Pages).
 - 2026-11-28: round answers (drag + auto-spin, private hover previews, Cloudflare analytics, 4 languages).
+- 2026-11-28: round answers (previews for all, Claude-drafted translations, hand-edited data, no 3D library).
