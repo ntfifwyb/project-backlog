@@ -82,6 +82,11 @@ to put on a CV.
          as you scroll or hover; the whole site fits in a few KB.
       7. Living spider web: the README's web made physical; strands tremble on hover, new
          projects get spun in.
+      → 2026-11-28: user is "with 1, 3, 5, 6, and 7" (2 and 4 dropped); still choosing.
+        Claude's combined suggestion: the globe is the world; web strands are the arcs
+        between related projects; the factory is the globe's night side (lit cities =
+        sessions running, day/night line in the user's real time); decompressor is the
+        loading and text layer; the tesseract is the Research mode.
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -101,3 +106,4 @@ to put on a CV.
 - 2026-11-28: created. Anthropic rules check: allowed (a personal portfolio site raises nothing under the Usage Policy or Consumer Terms).
 - 2026-11-28: round 1 answers (sections, creative project view, live + linked, domain later).
 - 2026-11-28: concept options added (user asked for creative alternatives).
+- 2026-11-28: user narrowed concepts to 1, 3, 5, 6, 7.
