@@ -45,6 +45,9 @@ to put on a CV.
 
 - A plain text list of all projects.
 - Pages for skills, hobbies, contact.
+- Hover previews (screenshot, video) for private projects.
+- Four languages (English, Spanish, German, Esperanto) with a language switch.
+- Cloudflare Web Analytics.
 
 ### Later
 
@@ -77,6 +80,12 @@ to put on a CV.
 - A plain text list of all projects sits next to the tesseract.
 - Look: monochrome, white wireframe on true black (#000), greys only.
 - Hosting: Cloudflare Pages (static, free).
+- Rotation: slow auto-spin until touched; drag rotates (mouse and touch); click a cell to
+  open it.
+- Private projects are shown; hovering one shows a preview of it ("a screenshot, video,
+  and whatnot") instead of a repo link.
+- Analytics: Cloudflare Web Analytics (cookieless).
+- Languages: English, Spanish, German, Esperanto, chosen with "a toggle or dropdown".
 
 ## Open questions *
 
@@ -129,6 +138,12 @@ to put on a CV.
 - [x] Look and feel? → Monochrome, true black.
 - [x] Blog in the MVP? → Later.
 - [x] Hosting? → Cloudflare Pages.
+- [x] How is it rotated? → Drag + slow auto-spin; click a cell to open it.
+- [x] Private projects? → Shown; hover shows a preview ("a screenshot, video, and
+      whatnot").
+- [x] Analytics? → Cloudflare Web Analytics.
+- [x] Languages? → English, Spanish, German, Esperanto, with a toggle or dropdown.
+- [ ] Do public projects get the hover preview too, or only private ones?
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -155,3 +170,4 @@ to put on a CV.
 - 2026-11-28: scaling chosen: recursive tesseract with time axis.
 - 2026-11-28: round answers (outer cube is a project area, merged six, time axis later, plain list).
 - 2026-11-28: round answers (Workflow area, monochrome, blog later, Cloudflare Pages).
+- 2026-11-28: round answers (drag + auto-spin, private hover previews, Cloudflare analytics, 4 languages).
