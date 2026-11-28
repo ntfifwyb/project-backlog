@@ -40,9 +40,8 @@ to put on a CV.
 
 - A website served on the user's own domain.
 - Sections the user listed: projects, skills, contact, hobbies, blog, "..." (list not final).
-- Projects shown in a creative way: one of a tesseract (groups are the cells of a rotating
-  4D hypercube) or a decompressor (text starts squashed and decompresses as you scroll or
-  hover); choice open.
+- Projects shown as a tesseract: a rotating 4D hypercube whose structure organises the
+  projects. It must stay a tesseract even as project categories grow (user).
 
 ### Later
 
@@ -60,14 +59,15 @@ to put on a CV.
 
 - Separate from the GitHub profile README project (`ntfifwyb/ntfifwyb`).
 - MVP success = live on the domain and linked from the CV.
+- Creative concept: the tesseract. It stays a tesseract as categories grow.
 
 ## Open questions *
 
 - [x] Main job of the site? → Projects, skills, contact, hobbies, blog, "..." (more than a
       project showcase).
 - [x] Success criterion? → Live on the domain and linked from the CV.
-- [ ] Creative concept for showing projects (a globe was the starting thought)? Narrowed
-      to one of 5 (tesseract) or 6 (decompressor), not both (user, 2026-11-28). Options
+- [x] Creative concept for showing projects (a globe was the starting thought)? →
+      5, the tesseract (user, 2026-11-28), after narrowing to 5 or 6. Options
       Claude suggested on 2026-11-28, from the user's repos and workflow:
       1. Two-hemisphere globe: the profile README's split made 3D (Development / Research
          hemispheres, AI as the core); groups are regions, projects are cities; empty
@@ -89,6 +89,19 @@ to put on a CV.
         between related projects; the factory is the globe's night side (lit cities =
         sessions running, day/night line in the user's real time); decompressor is the
         loading and text layer; the tesseract is the Research mode.
+- [ ] How does the tesseract hold a growing number of categories (it has 8 cells; there
+      are already ~10 groups)? Options Claude suggested on 2026-11-28:
+      a. Recursive: 8 top cells (AI is the inner cube); opening a cell zooms into a
+         tesseract of its own for that cell's groups or projects. Grows without limit.
+      b. Use all its parts: cells, 24 square faces, 32 edges, 16 vertices; categories
+         live on faces, projects on vertices/edges.
+      c. 4D coordinates: the 4 axes are dimensions of the work (e.g. development ↔
+         research, tool ↔ content); each project is a point inside; categories are
+         regions or filters.
+      d. Carousel: always 8 visible cells; as it rotates through 4D, the cell passing
+         behind takes the next group's label.
+      e. Time as the 4th axis: rotating through w moves through dates, showing the
+         portfolio as it was.
 - [ ] Which domain? → Not yet; decide later (buying it is the user's decision).
 
 ## Risks and unknowns
@@ -111,3 +124,4 @@ to put on a CV.
 - 2026-11-28: user narrowed concepts to 1, 3, 5, 6, 7.
 - 2026-11-28: concept chosen: tesseract + decompressor.
 - 2026-11-28: correction: concept is 5 or 6, not both; choice reopened.
+- 2026-11-28: concept chosen: tesseract; scaling options added.
