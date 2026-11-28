@@ -60,6 +60,9 @@ to put on a CV.
 - Separate from the GitHub profile README project (`ntfifwyb/ntfifwyb`).
 - MVP success = live on the domain and linked from the CV.
 - Creative concept: the tesseract. It stays a tesseract as categories grow.
+- Growth: recursive. 8 top cells, AI is the inner cube; opening a cell zooms into a
+  tesseract of its own (groups, then projects).
+- Time is a 4th-axis feature: rotating through w shows the portfolio at past dates.
 
 ## Open questions *
 
@@ -89,8 +92,9 @@ to put on a CV.
         between related projects; the factory is the globe's night side (lit cities =
         sessions running, day/night line in the user's real time); decompressor is the
         loading and text layer; the tesseract is the Research mode.
-- [ ] How does the tesseract hold a growing number of categories (it has 8 cells; there
-      are already ~10 groups)? Options Claude suggested on 2026-11-28:
+- [x] How does the tesseract hold a growing number of categories (it has 8 cells; there
+      are already ~10 groups)? → a with e: recursive tesseract, plus time as the 4th axis
+      (user, 2026-11-28). Options Claude suggested on 2026-11-28:
       a. Recursive: 8 top cells (AI is the inner cube); opening a cell zooms into a
          tesseract of its own for that cell's groups or projects. Grows without limit.
       b. Use all its parts: cells, 24 square faces, 32 edges, 16 vertices; categories
@@ -125,3 +129,4 @@ to put on a CV.
 - 2026-11-28: concept chosen: tesseract + decompressor.
 - 2026-11-28: correction: concept is 5 or 6, not both; choice reopened.
 - 2026-11-28: concept chosen: tesseract; scaling options added.
+- 2026-11-28: scaling chosen: recursive tesseract with time axis.
