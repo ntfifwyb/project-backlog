@@ -51,7 +51,8 @@ wants it to run Linux rather than iOS.
 
 ### Not doing
 
-- 
+- The full Omarchy A desktop.
+- Our own kernel port from scratch.
 
 ## Constraints
 
@@ -66,15 +67,18 @@ wants it to run Linux rather than iOS.
 ## Decided
 
 - Priority order: screen, touch and Wi-Fi, then mobile data, then everything else.
+- Build on [Orchard](https://github.com/OrchardLinux/orchard) (kernel, drivers, boot, installer).
+- A minimal system with our own interface: Alpine base, full-screen terminal, touch keyboard.
+- Tethered boot is accepted: design for long uptime and good sleep.
+- The phone is a spare and may be erased.
 
 ## Open questions
 
-- [ ] Can this phone be erased, and is it a spare? iOS 16 on an A11 needs a phone that has
-      had no passcode since its last restore, so it probably has to be erased first.
-- [ ] Build on Orchard (it already boots Linux on this model), or make our own port?
-- [ ] Is a tethered boot acceptable? Every cold start needs a computer, a cable and DFU mode.
-- [ ] Which system: Omarchy A (full touch desktop), Minimal Linux (Alpine, console), or
-      something of our own?
+- [x] Can this phone be erased? → Yes, it's a spare. (iOS 16 on an A11 needs a phone that has
+      had no passcode since its last restore, so it probably has to be erased first.)
+- [x] Build on Orchard, or make our own port? → Orchard.
+- [x] Is a tethered boot acceptable? → Yes: every cold start needs a computer, a cable and DFU.
+- [x] Which system? → Minimal, with our own UI, not the Omarchy A desktop.
 - [ ] Keep iOS beside Linux, or give Linux the whole disk?
 
 ## Risks and unknowns
@@ -114,3 +118,4 @@ wants it to run Linux rather than iOS.
 ## Log
 
 - 2026-12-11: created; feasibility researched and the phone identified over USB.
+- 2026-12-11: round 1 answered (Orchard, spare phone, tethered, minimal system).
