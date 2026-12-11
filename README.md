@@ -35,14 +35,13 @@ _template/   brief.md (the template) and EXAMPLE.md (a finished brief)
 Rebuilt by `backlog index`; don't edit by hand.
 
 <!-- backlog:index:start -->
-### Ready (6)
+### Ready (5)
 
 | Project | Summary | Tags | Pri | Effort | Updated |
 |---|---|---|---|---|---|
 | [antclny](projects/antclny/brief.md) | An ant colony simulation that runs as a webpage, made to be watched. | simulation, web |  |  | 2026-11-11 |
 | [file-converter](projects/file-converter/brief.md) | A general file converter (an ffmpeg wrapper "or whatever" does the job) that converts files to other formats,… | converter, ffmpeg, downloader, desktop, web |  |  | 2026-11-11 |
 | [good-or-bad](projects/good-or-bad/brief.md) | A "classifier" where the human is the classifier, made as an Anki deck. | education, health, habits |  |  | 2026-11-12 |
-| [lix](projects/lix/brief.md) | Linux on the user's own iPhone X, so the phone becomes their communication device with their devbox (a ThinkC… | linux, iphone, hardware |  |  | 2026-12-11 |
 | [real-world-ores](projects/real-world-ores/brief.md) | A Minecraft mod whose goal is to add every ore from real life: every listed mineral (the IMA list, roughly 6,… | minecraft, mod, game |  |  | 2026-11-19 |
 | [stopwatch](projects/stopwatch/brief.md) | An extremely minimalistic stopwatch app: a small, monochrome window with no window bar, draggable from anywhe… | desktop, utility |  |  | 2026-11-12 |
 
@@ -52,7 +51,7 @@ Rebuilt by `backlog index`; don't edit by hand.
 |---|---|---|---|---|---|
 | [vehicle-telemetry-decoder](projects/vehicle-telemetry-decoder/brief.md) | A tool the user will actually use on their own car: a device plugged into the car sends its raw data to an ap… | automotive, obd-ii, mobile |  |  | 2026-11-11 |
 
-### Started (12)
+### Started (13)
 
 | Project | Repo | Summary | Started |
 |---|---|---|---|
@@ -60,6 +59,7 @@ Rebuilt by `backlog index`; don't edit by hand.
 | [diplomatic-vat-refund](started/diplomatic-vat-refund.md) | [ntfifwyb/diplomatic-vat-refund](https://github.com/ntfifwyb/diplomatic-vat-refund) | Automate as much as possible of the VAT reimbursement process for diplomatic entities in Germany (missions and their members, who reclaim VAT from the Bundeszentralamt für Steuern, BZSt). | 2026-11-05 |
 | [higher-dimensions](started/higher-dimensions.md) | [instructional-pages/higher-dimensions](https://github.com/instructional-pages/higher-dimensions) | A public, browser-based course for properly learning how dimensions work: 4D first, then 5D, 6D and beyond. | 2026-10-27 |
 | [inpdcmprssr](started/inpdcmprssr.md) | [cmprssd/inpdcmprssr](https://github.com/cmprssd/inpdcmprssr) | A tool that extracts a compressed file and deletes the parts of it it has already read as it goes, so extracting doesn't need disk space for both the archive and its output. | 2026-11-26 |
+| [lix](started/lix.md) | [ntfifwyb/lix](https://github.com/ntfifwyb/lix) | Linux on the user's own iPhone X, so the phone becomes their communication device with their devbox (a ThinkCentre running Arch Linux): pick it up, connect remotely over SSH, work. | 2026-12-11 |
 | [mathematics](started/mathematics.md) | [prsnlanki/mathematics](https://github.com/prsnlanki/mathematics) | A mathematics Anki deck, `Mathematics` in Anki, built like the user's other prsnlanki decks (deutsch, english, espanol, esperanto): one repo, one subdeck folder per kind of card, packaged into one `.apkg`. | 2026-11-19 |
 | [nfsh](started/nfsh.md) | [cmprssd/nfsh](https://github.com/cmprssd/nfsh) | nfsh is a heavily optimized version of **Need for Speed: Heat** (Ghost Games / EA, 2019), in the same spirit as `cmprssd/swjkja`: the same game, but a smaller footprint on disk, much faster, and more reliable. | 2026-10-30 |
 | [ntfifwyb](started/ntfifwyb.md) | [ntfifwyb/ntfifwyb](https://github.com/ntfifwyb/ntfifwyb) | A minimalist portfolio shown on the user's GitHub profile page (https://github.com/ntfifwyb), built as a GitHub profile README. | 2026-11-25 |
