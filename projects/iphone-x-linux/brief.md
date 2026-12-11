@@ -33,7 +33,13 @@ wants it to run Linux rather than iOS.
 
 ## Success criteria
 
-- [ ] 
+- [ ] From a woken phone, using only the touchscreen, the user reaches a ThinkCentre shell
+      over SSH within 15 seconds.
+- [ ] The user can type and run a 40-character command on the touch keyboard, including Ctrl,
+      Esc, Tab and arrows.
+- [ ] After 8 hours asleep off the charger, the phone wakes, rejoins Wi-Fi and reconnects with
+      no cable.
+- [ ] The same SSH connection works from a Wi-Fi network other than the home one.
 
 ## Scope
 
@@ -71,6 +77,9 @@ wants it to run Linux rather than iOS.
 - A minimal system with our own interface: Alpine base, full-screen terminal, touch keyboard.
 - Tethered boot is accepted: design for long uptime and good sleep.
 - The phone is a spare and may be erased.
+- Linux gets the whole disk; iOS goes.
+- Waking the phone shows the devbox: a full-screen terminal in a persistent tmux session.
+- Touch is the first milestone; no interface work until it works.
 
 ## Open questions
 
@@ -79,7 +88,10 @@ wants it to run Linux rather than iOS.
 - [x] Build on Orchard, or make our own port? → Orchard.
 - [x] Is a tethered boot acceptable? → Yes: every cold start needs a computer, a cable and DFU.
 - [x] Which system? → Minimal, with our own UI, not the Omarchy A desktop.
-- [ ] Keep iOS beside Linux, or give Linux the whole disk?
+- [x] Keep iOS beside Linux, or give Linux the whole disk? → Linux only.
+- [x] What shows on wake? → Straight into the devbox: a full-screen terminal attached to a
+      persistent tmux session on the ThinkCentre.
+- [x] If touch fails on this phone? → Fix the driver first, before building any interface.
 
 ## Risks and unknowns
 
@@ -90,6 +102,10 @@ wants it to run Linux rather than iOS.
 - **Getting in is flaky.** checkm8 itself can't be patched, but on the iPhone X about half
   the attempts fall back to iOS (orchard#40, #236). Retrying usually works. Intel hosts with
   a USB-A to Lightning cable have the best reports; Apple's USB-C cable fails.
+- **Removing iOS may break the boot route.** On an iPad Air 2 with iOS removed, the palera1n
+  route failed 10 times out of 10 and only Orchard's iBSS route worked (orchard#714); the
+  iPhone X has only the palera1n route. Orchard's docs say launching still works. Confirm on
+  an A11 before deleting iOS.
 - **Tethered.** If the battery dies away from a computer, Linux is gone until it is launched
   again by cable.
 - **Charging under Linux is unproven:** no driver, though the D22 owner says it charges.
@@ -119,3 +135,4 @@ wants it to run Linux rather than iOS.
 
 - 2026-12-11: created; feasibility researched and the phone identified over USB.
 - 2026-12-11: round 1 answered (Orchard, spare phone, tethered, minimal system).
+- 2026-12-11: round 2 answered (success criteria, Linux only, devbox on wake, touch first).
