@@ -1,6 +1,6 @@
 ---
 title: Daily Digest
-status: idea
+status: archived
 created: 2026-12-11
 updated: 2026-12-11
 owner: ntfifwyb
@@ -78,3 +78,4 @@ Not stated yet.
 ## Log
 
 - 2026-12-11: created.
+- 2026-12-11: archived: the user dropped the idea during the first question round; no reason given

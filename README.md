@@ -45,11 +45,10 @@ Rebuilt by `backlog index`; don't edit by hand.
 | [real-world-ores](projects/real-world-ores/brief.md) | A Minecraft mod whose goal is to add every ore from real life: every listed mineral (the IMA list, roughly 6,… | minecraft, mod, game |  |  | 2026-11-19 |
 | [stopwatch](projects/stopwatch/brief.md) | An extremely minimalistic stopwatch app: a small, monochrome window with no window bar, draggable from anywhe… | desktop, utility |  |  | 2026-11-12 |
 
-### Idea (2)
+### Idea (1)
 
 | Project | Summary | Tags | Pri | Effort | Updated |
 |---|---|---|---|---|---|
-| [daily-digest](projects/daily-digest/brief.md) | A daily digest, "sort of a morning message", for the user's main computer (a ThinkPad T15). | desktop, personal |  |  | 2026-12-11 |
 | [vehicle-telemetry-decoder](projects/vehicle-telemetry-decoder/brief.md) | A tool the user will actually use on their own car: a device plugged into the car sends its raw data to an ap… | automotive, obd-ii, mobile |  |  | 2026-11-11 |
 
 ### Started (12)
@@ -68,4 +67,10 @@ Rebuilt by `backlog index`; don't edit by hand.
 | [quantum-zeno-effect](started/quantum-zeno-effect.md) | [instructional-pages/quantum-zeno-effect](https://github.com/instructional-pages/quantum-zeno-effect) | A GitHub Pages site where you learn about the quantum Zeno effect. | 2026-10-30 |
 | [van-buren-van-buren-and-van-buren](started/van-buren-van-buren-and-van-buren.md) | [permylastemailstudios/van-buren-van-buren-and-van-buren](https://github.com/permylastemailstudios/van-buren-van-buren-and-van-buren) | A Garry's Mod gamemode for office roleplay. | 2026-11-20 |
 | [voice-home-control](started/voice-home-control.md) | [ntfifwyb/voice-home-control](https://github.com/ntfifwyb/voice-home-control) | A home control assistant with voice control, for the user's own home: a standalone app that listens for fixed spoken commands, recognised offline, and controls their Xiaomi Smart LED Bulb and Xiaomi Smart Tower Fan 2 over Xiaomi's local MIoT protocol. | 2026-11-14 |
+
+### Archived (1)
+
+| Project | Summary | Tags | Pri | Effort | Updated |
+|---|---|---|---|---|---|
+| [daily-digest](projects/daily-digest/brief.md) | A daily digest, "sort of a morning message", for the user's main computer (a ThinkPad T15). | desktop, personal |  |  | 2026-12-11 |
 <!-- backlog:index:end -->
