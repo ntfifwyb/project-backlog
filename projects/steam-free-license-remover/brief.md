@@ -1,6 +1,6 @@
 ---
 title: Steam Free License Remover
-status: idea
+status: ready
 created: 2026-12-12
 updated: 2026-12-12
 owner: verticillum
@@ -54,16 +54,13 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - The waybar module is always visible: an idle state you click to start.
 - Temporary tool: an install command adds the waybar module and systemd user service to
   ~/.config itself, and an uninstall command removes everything it added (module, service,
-  token, state), leaving the setup as it was.
+  token, state), leaving the setup as it was. When the run finishes (no removable licenses
+  left) it uninstalls itself automatically.
 - Logs in to Steam itself: username, password and a Steam Guard code once, then a saved
   refresh token renews the session without asking again until it expires.
 - A systemd user service; clicking the waybar module starts and stops it (a CLI does too).
 - The waybar module shows only how many were removed; its tooltip shows everything else
   (licenses left on account, rate-limit waits, failures, pace, elapsed time).
-
-### Later
-
-- 
 
 ### Not doing
 
@@ -93,6 +90,8 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - The tool installs its own waybar module and service (not personal-linux-setup): it's
   temporary, and everything gets deleted when the job is done.
 - License: MIT.
+- On finish: auto-uninstall from the machine.
+- The repo stays in verticillum afterwards, archived on GitHub as a record.
 
 ## Open questions
 
@@ -107,6 +106,8 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - [x] Waybar when not running? → Always visible.
 - [x] Where does the waybar config go? → Temporary tool, so the tool installs it (and removes it).
 - [x] License? → MIT.
+- [x] What happens when the run finishes? → Auto-uninstall.
+- [x] Does the repo stay after uninstall? → Yes, kept and archived.
 
 ## Risks and unknowns
 
@@ -122,7 +123,9 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 
 ## First session
 
-- 
+- A CLI that logs in once (Steam Guard) and lists the removable free licenses on the
+  account without removing any, so the "never a paid license" rule can be checked against
+  the real account before the first removal.
 
 ## References
 
@@ -136,3 +139,5 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - 2026-12-12: round 1: repo in verticillum, real Steam login, waybar click control and display.
 - 2026-12-12: round 2: success criteria, waybar-only status, no keep list, Python.
 - 2026-12-12: round 3: terminal login, always-visible module, self-install/uninstall (temporary tool), MIT.
+- 2026-12-12: round 4: auto-uninstall on finish; repo kept and archived.
+- 2026-12-12: idea → ready
