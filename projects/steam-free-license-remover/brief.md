@@ -49,6 +49,12 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
   wait and retry on rate limit,
   skip a license after 3 failed attempts, resumable because removed licenses disappear.
 - Headless: no browser, no GUI.
+- First login is a one-time terminal command (password + Steam Guard code); the password
+  is never stored, only the refresh token.
+- The waybar module is always visible: an idle state you click to start.
+- Temporary tool: an install command adds the waybar module and systemd user service to
+  ~/.config itself, and an uninstall command removes everything it added (module, service,
+  token, state), leaving the setup as it was.
 - Logs in to Steam itself: username, password and a Steam Guard code once, then a saved
   refresh token renews the session without asking again until it expires.
 - A systemd user service; clicking the waybar module starts and stops it (a CLI does too).
@@ -82,6 +88,11 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - Control: clicking the waybar module starts/stops a systemd user service.
 - Waybar text: removed count only; everything else in the tooltip.
 - Language: Python.
+- First login: a terminal command, run once.
+- Waybar module always visible, including when idle.
+- The tool installs its own waybar module and service (not personal-linux-setup): it's
+  temporary, and everything gets deleted when the job is done.
+- License: MIT.
 
 ## Open questions
 
@@ -92,6 +103,10 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - [x] How do finish and errors reach the user? → Waybar only, no desktop notifications.
 - [x] KEEP list? → No; remove every removable free license. Make sure no paid one is removed.
 - [x] Language? → Python.
+- [x] How does the first Steam login happen? → Terminal command, once.
+- [x] Waybar when not running? → Always visible.
+- [x] Where does the waybar config go? → Temporary tool, so the tool installs it (and removes it).
+- [x] License? → MIT.
 
 ## Risks and unknowns
 
@@ -120,3 +135,4 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - 2026-12-12: created.
 - 2026-12-12: round 1: repo in verticillum, real Steam login, waybar click control and display.
 - 2026-12-12: round 2: success criteria, waybar-only status, no keep list, Python.
+- 2026-12-12: round 3: terminal login, always-visible module, self-install/uninstall (temporary tool), MIT.
