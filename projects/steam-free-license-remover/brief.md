@@ -3,7 +3,7 @@ title: Steam Free License Remover
 status: idea
 created: 2026-12-12
 updated: 2026-12-12
-owner: ntfifwyb
+owner: verticillum
 repo:
 tags: [steam, linux, waybar, cli]
 stack: []
@@ -18,7 +18,7 @@ priority:
 A headless Linux recreation of the user's browser-console script
 (`refs/browser-console-version.js`) that bulk-removes free licenses from their own Steam
 account. No browser and no GUI if possible; while it runs, a waybar module shows that it is
-running. It goes in "mycelium", the user's tools directory.
+running. It goes in verticillum, the user's tools org on GitHub.
 
 ## Problem
 
@@ -44,7 +44,11 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
   optional KEEP list (name substring, regex, package id), wait and retry on rate limit,
   skip a license after 3 failed attempts, resumable because removed licenses disappear.
 - Headless: no browser, no GUI.
-- A waybar module that shows it is running.
+- Logs in to Steam itself: username, password and a Steam Guard code once, then a saved
+  refresh token renews the session without asking again until it expires.
+- A systemd user service; clicking the waybar module starts and stops it (a CLI does too).
+- The waybar module shows only how many were removed; its tooltip shows everything else
+  (licenses left on account, rate-limit waits, failures, pace, elapsed time).
 
 ### Later
 
@@ -61,12 +65,19 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 
 ## Decided
 
-- Lives in mycelium, the user's tools directory.
+- Repo: `verticillum/steam-free-license-remover` (verticillum is the user's tools org; the
+  user called it "mycelium").
+- Login: real Steam login (password + Steam Guard once, then saved refresh token), not a
+  pasted browser cookie.
+- Control: clicking the waybar module starts/stops a systemd user service.
+- Waybar text: removed count only; everything else in the tooltip.
 
 ## Open questions
 
-- [ ] Where is mycelium? No `mycelium` folder under ~/organizations and no
-  `ntfifwyb/mycelium` repo on GitHub exist yet.
+- [x] Where does it live ("mycelium")? → verticillum org.
+- [x] How does it log in without a browser? → Real Steam login, saved refresh token.
+- [x] How is it started and stopped? → Click the waybar module (systemd user service).
+- [x] What does waybar show? → Just how many were removed; tooltip shows everything else.
 
 ## Risks and unknowns
 
@@ -93,3 +104,4 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 ## Log
 
 - 2026-12-12: created.
+- 2026-12-12: round 1: repo in verticillum, real Steam login, waybar click control and display.
