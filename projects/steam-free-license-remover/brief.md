@@ -6,7 +6,7 @@ updated: 2026-12-12
 owner: verticillum
 repo:
 tags: [steam, linux, waybar, cli]
-stack: []
+stack: [python, systemd, waybar]
 effort:
 priority:
 ---
@@ -33,7 +33,12 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 
 ## Success criteria
 
-- [ ] 
+- [ ] When started, the waybar module shows the removed count within 5 s and updates it
+  after each removal.
+- [ ] After a full run, no purchased or gifted license is gone; only licenses that had a
+  "Remove" link are.
+- [ ] When stopped or rebooted mid-run, the next start continues with the remaining
+  licenses without a new Steam login.
 
 ## Scope
 
@@ -41,7 +46,7 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 
 - Same behaviour as the browser version: walk all license pages, remove every license
   that has a "Remove" link (purchases and gifts have none, so they are never touched),
-  optional KEEP list (name substring, regex, package id), wait and retry on rate limit,
+  wait and retry on rate limit,
   skip a license after 3 failed attempts, resumable because removed licenses disappear.
 - Headless: no browser, no GUI.
 - Logs in to Steam itself: username, password and a Steam Guard code once, then a saved
@@ -57,11 +62,16 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 ### Not doing
 
 - A GUI or a browser window.
+- A KEEP list: every removable free license is removed, always.
+- Desktop notifications: finish, stop and errors (e.g. login expired) show only as a
+  change in the waybar module.
 
 ## Constraints
 
 - Linux (Arch, waybar). Development costs $0.
 - No Steam password, cookies or tokens in the repo.
+- **No paid license may ever be removed** (the user's emphasis). Only a license whose row
+  has Steam's own "Remove" link is a candidate.
 
 ## Decided
 
@@ -71,6 +81,7 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
   pasted browser cookie.
 - Control: clicking the waybar module starts/stops a systemd user service.
 - Waybar text: removed count only; everything else in the tooltip.
+- Language: Python.
 
 ## Open questions
 
@@ -78,6 +89,9 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 - [x] How does it log in without a browser? → Real Steam login, saved refresh token.
 - [x] How is it started and stopped? → Click the waybar module (systemd user service).
 - [x] What does waybar show? → Just how many were removed; tooltip shows everything else.
+- [x] How do finish and errors reach the user? → Waybar only, no desktop notifications.
+- [x] KEEP list? → No; remove every removable free license. Make sure no paid one is removed.
+- [x] Language? → Python.
 
 ## Risks and unknowns
 
@@ -105,3 +119,4 @@ The user only, on their Arch Linux machine with waybar, against their own Steam 
 
 - 2026-12-12: created.
 - 2026-12-12: round 1: repo in verticillum, real Steam login, waybar click control and display.
+- 2026-12-12: round 2: success criteria, waybar-only status, no keep list, Python.
