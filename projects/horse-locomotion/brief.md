@@ -45,6 +45,10 @@ other games can drop in.
 
 - Body and movement: gaits, transitions between them, turning, slopes, foot placement on
   the terrain, momentum, idles.
+- Gaits: walk, trot, canter, gallop, rein-back, and the transitions between them.
+- Natural idles: weight shifts, head, ear and tail movement, grazing, resting a hind leg.
+- Secondary motion in the library: tail, mane, skin and muscle jiggle, breathing, driven
+  by the gait.
 - Riderless: the horse alone.
 - Drives any horse rig: developers map their skeleton's bones to the library's; a
   reference horse rig ships as an example.
@@ -61,6 +65,8 @@ other games can drop in.
 ### Later
 
 - Unity and Unreal adapters.
+- Tölt and pace, for gaited breeds (Icelandic, Paso Fino).
+- Actions: rearing, jumping, lying down, rolling.
 - A rider: rider input, mounting, rider posture following the horse.
 - Behaviour: a horse "mind" (spooking, temperament, herd following).
 
@@ -93,6 +99,7 @@ other games can drop in.
   can ship in the public repo.
 - Parametric builds from day one.
 - Steering API: desired speed + heading.
+- Packaging: a small C library (static/shared) with one public header and a plain Makefile.
 - Terrain API: a ground query callback.
 - Usage policy: allowed. A game-development library about horse movement; nothing in
   Anthropic's Usage Policy applies.
@@ -114,6 +121,10 @@ other games can drop in.
 - [x] Different builds in v1? → Parametric from day one.
 - [x] How does a game steer? → Desired speed + heading.
 - [x] Terrain? → Ground query callback.
+- [x] Gaits in v1? → Walk, trot, canter, gallop (+ rein-back, transitions); tölt and pace later.
+- [x] Secondary motion? → In the library: tail, mane, muscles, breathing.
+- [x] Packaging? → Small C library + one header, Makefile.
+- [x] Idles and actions? → Natural idles only; actions later.
 - [ ] How is realistic motion produced? → The user asked for thorough research first
   (mocap and motion matching, physics and biomechanics, learned controllers); if it is
   unsatisfying, physics + biomechanics. Options:
@@ -141,3 +152,4 @@ other games can drop in.
 - 2026-12-17: round 2: riderless first, C, ituzaingostudio; motion approach pending research.
 - 2026-12-17: round 3: any rig, demo viewer, Godot first, per-horse budget.
 - 2026-12-17: round 4: PD/CC0 footage, parametric builds, speed+heading API, ground callback.
+- 2026-12-17: round 5: four gaits, secondary motion, C lib + header, natural idles.
