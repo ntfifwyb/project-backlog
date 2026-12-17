@@ -35,6 +35,9 @@ the few where you play as a horse (see References) are not this specific game.
 - [ ] When running in the MVP landscape, the game uses under 256 MB of RAM.
 - [ ] When galloping across the landscape at 1080p, it holds a steady 60 fps on the
   development machine (ThinkCentre M710q: i5-7400T, Intel HD 630 integrated graphics).
+- [ ] When packaged for Linux, the tarball is under 100 MB.
+- [ ] In each gait (walk, trot, canter, gallop), the hoof order and timing match published
+  horse gait data within 10%, and the hooves don't slide on the ground.
 
 ## Scope *
 
@@ -169,6 +172,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Hosting? → A player hosts.
 - [x] Foal? → An AI horse that grows up over time.
 - [x] Network-ready engine from the start? → Yes.
+- [x] Download size? → Under 100 MB.
+- [x] Startup time? → No target.
+- [x] Gait check? → Footfall order and timing within 10% of published data, no sliding.
+- [x] First session? → Steppe + placeholder horse.
 
 ## Risks and unknowns
 
@@ -189,7 +196,8 @@ the few where you play as a horse (see References) are not this specific game.
 
 ## First session
 
-- 
+- An SDL3 + OpenGL 3.3 window with endless procedural steppe terrain and a box-shaped
+  placeholder horse that can be steered through the gaits with the free-orbit camera.
 
 ## References
 
@@ -213,3 +221,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 10: mane/tail physics, CC0 sounds, terrain affects movement; breed open.
 - 2026-12-17: round 11: Mongolian horse first, breeds later, online co-op with foals later.
 - 2026-12-17: round 12: co-op 2-4 players, player-hosted, foal grows up, net-ready engine.
+- 2026-12-17: round 13: size and gait criteria, first session.
