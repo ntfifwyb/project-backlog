@@ -45,7 +45,10 @@ the few where you play as a horse (see References) are not this specific game.
 - One fixed horse.
 - A day/night cycle: the sun moves through dawn, day, dusk and night.
 - Horse gaits (walk, trot, canter, gallop) that look and feel good, and a good camera.
-- No goals or objectives yet.
+- No goals or objectives yet, and no stamina: the horse can gallop forever.
+- Controls: keyboard + mouse and gamepad from the start. Forward shifts up a gait (walk,
+  trot, canter, gallop), back shifts down.
+- Actions: jump over small obstacles, rear, neigh.
 
 ### Later
 
@@ -92,6 +95,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] World size? → Endless, procedural.
 - [x] Horse appearance? → One fixed horse in the MVP.
 - [x] Time of day? → Day/night cycle.
+- [x] Input? → Keyboard + mouse and gamepad.
+- [x] Speed control? → Shift up/down through gaits.
+- [x] Stamina? → None.
+- [x] Actions in the MVP? → Jump, rear, neigh.
 - [ ] Where the horse model, textures and animations come from (AI-generated, open
   datasets, hand-made).
 
@@ -126,3 +133,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 1: name, look, own engine, MVP.
 - 2026-12-17: round 2: C + SDL3 + OpenGL 3.3, RAM and fps targets, camera.
 - 2026-12-17: round 3: Mongolian steppe, endless procedural world, one horse, day/night.
+- 2026-12-17: round 4: input, gait shifting, no stamina, jump/rear/neigh.
