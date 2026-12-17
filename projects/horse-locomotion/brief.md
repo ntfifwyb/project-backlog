@@ -62,8 +62,14 @@ other games can drop in.
 - Terrain through a ground query callback: point in; ground height, normal and surface
   type out.
 
+- Linux only in the first version.
+- Automated gait checks in local CI: footfall order, duty factors and stride vs speed
+  compared against published tables, plus a foot-sliding check.
+
 ### Later
 
+- A browser demo: the viewer compiled to WebAssembly, hosted free on Cloudflare.
+- Windows and macOS builds.
 - Unity and Unreal adapters.
 - Tölt and pace, for gaited breeds (Icelandic, Paso Fino).
 - Actions: rearing, jumping, lying down, rolling.
@@ -133,6 +139,9 @@ other games can drop in.
 - [x] Reference model? → Blender Python script.
 - [x] First session? → Walk on flat ground.
 - [x] Shared with Caballus? → No, kept separate.
+- [x] Web demo? → Yes, after the MVP (WebAssembly on Cloudflare).
+- [x] Platforms in v1? → Linux only first.
+- [x] Automated realism checks? → Gait data tests in local CI.
 - [ ] How is realistic motion produced? → The user asked for thorough research first
   (mocap and motion matching, physics and biomechanics, learned controllers); if it is
   unsatisfying, physics + biomechanics. Options:
@@ -163,3 +172,4 @@ other games can drop in.
 - 2026-12-17: round 4: PD/CC0 footage, parametric builds, speed+heading API, ground callback.
 - 2026-12-17: round 5: four gaits, secondary motion, C lib + header, natural idles.
 - 2026-12-17: round 6: C/SDL3 viewer, Blender-script model, first session, separate from Caballus.
+- 2026-12-17: round 7: web demo later, Linux only first, gait data tests.
