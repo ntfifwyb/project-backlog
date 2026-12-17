@@ -52,6 +52,11 @@ the few where you play as a horse (see References) are not this specific game.
 - Sound: no music, only nature: hooves, breathing, wind, birds.
 - Life: birds (flocks rising from the grass) and distant animals as simple silhouettes.
 - Weather: wind only; grass and mane move in it.
+- Terrain features: rolling hills, shallow streams to splash through, rock outcrops,
+  small lakes.
+- Jumps are over natural obstacles only: streams, fallen logs, low rocks, ditches.
+- Handling has real momentum: no turning on the spot at a gallop; wide arcs, leaning,
+  slowing to turn sharply.
 - No HUD: nothing on screen while playing, just a pause menu.
 
 ### Later
@@ -63,6 +68,7 @@ the few where you play as a horse (see References) are not this specific game.
 ### Not doing
 
 - Riding a horse: the player is the horse.
+- Human things in the world (fences, walls, camps) as obstacles.
 - Herd, survival needs (hunger, thirst) and predators are not in the MVP.
 
 ## Constraints
@@ -79,7 +85,8 @@ the few where you play as a horse (see References) are not this specific game.
   after research (see Risks).
 - Engine: own engine, not Godot or another existing engine. Written in C with SDL3 and
   OpenGL 3.3 (Vulkan and pure assembly were considered and dropped).
-- Camera: third person, behind and above the horse.
+- Camera: third person, behind and above the horse, free orbit: it stays where the
+  player puts it until they move it.
 - Linux first.
 - Horse model: built by hand (e.g. in Blender from reference photos), not AI-generated.
 - Gaits: procedural animation driven by real horse gait data (footfall timings), with foot
@@ -126,6 +133,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Price? → Free forever.
 - [x] Linux packaging? → Single static binary + data.
 - [x] Second OS? → Windows.
+- [x] Camera control? → Free orbit.
+- [x] Handling? → Real momentum.
+- [x] Terrain features? → Hills, streams, rocks, lakes.
+- [x] Jump obstacles? → Natural only.
 
 ## Risks and unknowns
 
@@ -162,3 +173,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 5: hand-made model, procedural gaits, CC0 textures, CC0/MIT only.
 - 2026-12-17: round 6: nature sound only, birds and distant animals, wind, no HUD.
 - 2026-12-17: round 7: private repo, free forever, static Linux binary, Windows next.
+- 2026-12-17: round 8: free-orbit camera, real momentum, terrain features, natural jumps.
