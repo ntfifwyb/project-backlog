@@ -49,9 +49,14 @@ the few where you play as a horse (see References) are not this specific game.
 - Controls: keyboard + mouse and gamepad from the start. Forward shifts up a gait (walk,
   trot, canter, gallop), back shifts down.
 - Actions: jump over small obstacles, rear, neigh.
+- Sound: no music, only nature: hooves, breathing, wind, birds.
+- Life: birds (flocks rising from the grass) and distant animals as simple silhouettes.
+- Weather: wind only; grass and mane move in it.
+- No HUD: nothing on screen while playing, just a pause menu.
 
 ### Later
 
+- Rain, snow, fog and storms.
 - Choice of coat colors for the horse.
 - Ports to other operating systems.
 
@@ -109,6 +114,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Animation? → Procedural from real gait data.
 - [x] Textures? → CC0 photo textures.
 - [x] Licences? → CC0 / MIT only.
+- [x] Music? → None, only nature sounds.
+- [x] Other life? → Birds and distant animals.
+- [x] Weather? → Wind only in the MVP.
+- [x] HUD? → None.
 
 ## Risks and unknowns
 
@@ -143,3 +152,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 3: Mongolian steppe, endless procedural world, one horse, day/night.
 - 2026-12-17: round 4: input, gait shifting, no stamina, jump/rear/neigh.
 - 2026-12-17: round 5: hand-made model, procedural gaits, CC0 textures, CC0/MIT only.
+- 2026-12-17: round 6: nature sound only, birds and distant animals, wind, no HUD.
