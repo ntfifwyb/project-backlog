@@ -101,8 +101,13 @@ other games can drop in.
   published gait data.
 - First engine adapter: Godot.
 - Budget per horse: ≤0.5 ms per frame and ≤16 MB on the development machine.
-- Comparison footage: public domain or CC0 only (e.g. Muybridge, Wikimedia Commons), so it
-  can ship in the public repo.
+- Comparison footage: the repo ships only public-domain or CC0 material: Muybridge plates
+  (walk, trot, canter, gallop and two transitions), frame-synced to the gait. Almost no
+  PD/CC0 horse video exists, so CC BY or other clips are used locally only, never committed.
+- Missing numbers (full joint curves, gallop joint angles, transition lengths, hoof swing
+  height, lean table, rein-back) are tuned by eye against Muybridge and PFERD (private),
+  and every constant is logged in a table as "sourced" or "tuned", to be replaced if data
+  appears.
 - Parametric builds from day one.
 - Steering API: desired speed + heading.
 - Demo viewer: plain C + SDL3 + OpenGL, no engine.
@@ -151,6 +156,8 @@ other games can drop in.
 - [x] How is realistic motion produced? → After research (refs/reports): a
   biomechanics-driven procedural core with optional layers.
 - [x] Use PFERD? → Privately, for accuracy checks only; never committed.
+- [x] Footage given almost no PD/CC0 video? → Muybridge stills in the repo, other video local only.
+- [x] Numbers with no open source? → Tune by eye and log each as tuned.
 - [x] Ask dataset owners for permissive terms? → Not now.
 
 ## Risks and unknowns
@@ -160,16 +167,23 @@ other games can drop in.
 - No horse mocap can ship under MIT (PFERD, VAREN/SMAL, AI4Animation are non-commercial),
   so realism rests on the procedural core; personality motion (idles, startles) is where
   it most likely falls short of mocap.
+- Gap check (refs/reports/Horse locomotion MVP gaps.md): nothing blocks the MVP; the
+  walk and the CI gait tests can be built from primary sources. Measuring the Muybridge
+  plates (PD) can fill the walk phase, gallop footfall intervals and swing timing as MIT
+  data. Several sources contradict each other; the report flags them.
 - Open joint-angle curves through a full stride are scarce (Clayton's work is paywalled);
   PFERD checks and Muybridge plates may have to fill the gap.
 
 ## First session
 
 - The core library and the SDL3 viewer: a stick-figure horse walking on flat ground with
-  correct footfalls, checked against published gait data.
+  correct footfalls, checked against published gait data, with a CI benchmark of the
+  per-horse cost.
 
 ## References
 
+- [MVP gap report](refs/reports/Horse%20locomotion%20MVP%20gaps.md): which constants,
+  footage and tools are sourced, which must be tuned; notes in refs/research_notes/.
 - [Research report](refs/reports/Realistic%20horse%20locomotion%20approaches.md):
   mocap, physics, learned and procedural approaches compared; notes in refs/research_notes/.
 - PFERD: https://celiali.github.io/PFERD (non-commercial; private checks only).
@@ -187,4 +201,5 @@ other games can drop in.
 - 2026-12-17: round 6: C/SDL3 viewer, Blender-script model, first session, separate from Caballus.
 - 2026-12-17: round 7: web demo later, Linux only first, gait data tests.
 - 2026-12-17: research done; biomechanics core + layers, PFERD for private checks only.
+- 2026-12-17: MVP gap research; Muybridge + local video, tune-and-log for missing numbers.
 - 2026-12-17: idea → ready
