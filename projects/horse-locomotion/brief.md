@@ -3,10 +3,10 @@ title: Horse Locomotion
 status: idea
 created: 2026-12-17
 updated: 2026-12-17
-owner: ntfifwyb
-repo:
+owner: ituzaingostudio
+repo: ituzaingostudio/horse-locomotion
 tags: [library, game-dev, horse, animation]
-stack: []
+stack: [c]
 effort:
 priority:
 ---
@@ -43,8 +43,11 @@ other games can drop in.
 - Body and movement: gaits, transitions between them, turning, slopes, foot placement on
   the terrain, momentum, idles.
 
+- Riderless: the horse alone.
+
 ### Later
 
+- A rider: rider input, mounting, rider posture following the horse.
 - Behaviour: a horse "mind" (spooking, temperament, herd following).
 
 ### Not doing
@@ -64,7 +67,9 @@ other games can drop in.
 - Form: an engine-agnostic core library with no engine dependency, plus thin adapters for
   engines (e.g. Godot, Unity, Unreal, Caballus's own engine).
 - First version covers body and movement; behaviour comes later.
-- Open source under the MIT licence, public repo.
+- Open source under the MIT licence, public repo `ituzaingostudio/horse-locomotion`.
+- Core written in C.
+- Riderless first; rider support later.
 - Usage policy: allowed. A game-development library about horse movement; nothing in
   Anthropic's Usage Policy applies.
 
@@ -74,6 +79,14 @@ other games can drop in.
 - [x] Form? → Engine-agnostic core plus engine adapters.
 - [x] How far does realism reach first? → Body and movement; behaviour later.
 - [x] Licence? → Open source, MIT.
+- [x] Rider in the first version? → No, riderless first.
+- [x] Core language? → C.
+- [x] Repo owner? → ituzaingostudio.
+- [ ] How is realistic motion produced? → The user asked for thorough research first
+  (mocap and motion matching, physics and biomechanics, learned controllers); if it is
+  unsatisfying, physics + biomechanics. Options:
+  - physics + biomechanics: simulated skeleton driven by published gait data;
+  - motion matching on horse mocap: closest to RDR2, needs a permissive dataset.
 
 ## Risks and unknowns
 
@@ -93,3 +106,4 @@ other games can drop in.
 
 - 2026-12-17: created, from the Caballus idea, aimed at pure realism as a reusable library.
 - 2026-12-17: round 1: name, engine-agnostic core, body and movement first, MIT.
+- 2026-12-17: round 2: riderless first, C, ituzaingostudio; motion approach pending research.
