@@ -62,6 +62,7 @@ the few where you play as a horse (see References) are not this specific game.
   slowing to turn sharply.
 - A new random world each launch; the seed can be typed in to revisit a world.
 - Resume where you left: on quit the game saves seed, position and time of day.
+- Remappable controls (keyboard and gamepad) in settings.
 - Settings: resolution, vsync and three presets (low / medium / high: view distance,
   grass density, shadows).
 - Mane and tail: simple physics (chains of bones swinging with speed and wind).
@@ -71,6 +72,7 @@ the few where you play as a horse (see References) are not this specific game.
 
 ### Later
 
+- Photo mode: freeze, fly the camera, take a screenshot.
 - More breeds (e.g. a tall, elegant Arabian/Andalusian-like horse), each hand-made. The
   procedural gait adapts to each breed's proportions and speeds, so each moves differently.
 - Online co-op, small sessions, not massive servers. Players can form a herd, breed with
@@ -104,10 +106,13 @@ the few where you play as a horse (see References) are not this specific game.
 - Camera: third person, behind and above the horse, free orbit: it stays where the
   player puts it until they move it.
 - Linux first.
+- Menus in English only.
 - Build: plain Makefile.
 - Network-ready from the MVP: fixed-step simulation and input-driven state, so co-op is an
   addition, not a rewrite.
-- Horse model: built by hand (e.g. in Blender from reference photos), not AI-generated.
+- Horse model: built by hand, not with an AI mesh generator: Claude writes a Blender
+  Python script that builds the low-poly horse from real proportions and reference photos;
+  the user judges the result.
 - Gaits: procedural animation driven by real horse gait data (footfall timings), with foot
   placement on the terrain; not keyframed clips.
 - Textures: free CC0 photo textures (Poly Haven, ambientCG).
@@ -176,6 +181,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Startup time? → No target.
 - [x] Gait check? → Footfall order and timing within 10% of published data, no sliding.
 - [x] First session? → Steppe + placeholder horse.
+- [x] Who builds the model? → Claude, via a Blender Python script.
+- [x] Languages? → English only.
+- [x] Remappable controls? → Yes.
+- [x] Photo mode? → Later.
 
 ## Risks and unknowns
 
@@ -222,3 +231,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 11: Mongolian horse first, breeds later, online co-op with foals later.
 - 2026-12-17: round 12: co-op 2-4 players, player-hosted, foal grows up, net-ready engine.
 - 2026-12-17: round 13: size and gait criteria, first session.
+- 2026-12-17: round 14: model via Blender Python, English only, rebinding, photo mode later.
