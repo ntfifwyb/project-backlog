@@ -29,8 +29,8 @@ other games can drop in.
 ## Users and context
 
 - Game developers who want a realistic horse in their game, in any engine.
-- The user's own games, e.g. [Caballus](../caballus/brief.md), which stays the arcade,
-  relaxing horse game; this project is its realistic, reusable counterpart.
+- Related: [Caballus](../caballus/brief.md) stays the arcade, relaxing horse game with its
+  own simpler gait code; the two are kept separate.
 
 ## Success criteria *
 
@@ -85,7 +85,7 @@ other games can drop in.
 
 - Name: Horse Locomotion, repo `horse-locomotion`.
 - Form: an engine-agnostic core library with no engine dependency, plus thin adapters for
-  engines (e.g. Godot, Unity, Unreal, Caballus's own engine).
+  engines (e.g. Godot, Unity, Unreal).
 - First version covers body and movement; behaviour comes later.
 - Open source under the MIT licence, public repo `ituzaingostudio/horse-locomotion`.
 - Core written in C.
@@ -99,6 +99,10 @@ other games can drop in.
   can ship in the public repo.
 - Parametric builds from day one.
 - Steering API: desired speed + heading.
+- Demo viewer: plain C + SDL3 + OpenGL, no engine.
+- Reference horse model and rig: built by a Blender Python script Claude writes, from
+  real proportions; CC0.
+- Separate from Caballus: Caballus keeps its own gait code.
 - Packaging: a small C library (static/shared) with one public header and a plain Makefile.
 - Terrain API: a ground query callback.
 - Usage policy: allowed. A game-development library about horse movement; nothing in
@@ -125,6 +129,10 @@ other games can drop in.
 - [x] Secondary motion? → In the library: tail, mane, muscles, breathing.
 - [x] Packaging? → Small C library + one header, Makefile.
 - [x] Idles and actions? → Natural idles only; actions later.
+- [x] Viewer tech? → Plain C + SDL3 + OpenGL.
+- [x] Reference model? → Blender Python script.
+- [x] First session? → Walk on flat ground.
+- [x] Shared with Caballus? → No, kept separate.
 - [ ] How is realistic motion produced? → The user asked for thorough research first
   (mocap and motion matching, physics and biomechanics, learned controllers); if it is
   unsatisfying, physics + biomechanics. Options:
@@ -138,7 +146,8 @@ other games can drop in.
 
 ## First session
 
-- 
+- The core library and the SDL3 viewer: a stick-figure horse walking on flat ground with
+  correct footfalls, checked against published gait data.
 
 ## References
 
@@ -153,3 +162,4 @@ other games can drop in.
 - 2026-12-17: round 3: any rig, demo viewer, Godot first, per-horse budget.
 - 2026-12-17: round 4: PD/CC0 footage, parametric builds, speed+heading API, ground callback.
 - 2026-12-17: round 5: four gaits, secondary motion, C lib + header, natural idles.
+- 2026-12-17: round 6: C/SDL3 viewer, Blender-script model, first session, separate from Caballus.
