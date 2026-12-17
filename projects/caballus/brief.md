@@ -1,6 +1,6 @@
 ---
 title: Caballus
-status: idea
+status: ready
 created: 2026-12-17
 updated: 2026-12-17
 owner: ituzaingostudio
@@ -66,6 +66,11 @@ the few where you play as a horse (see References) are not this specific game.
   slowing to turn sharply.
 - A new random world each launch; the seed can be typed in to revisit a world.
 - Resume where you left: on quit the game saves seed, position and time of day.
+- Start: straight into the world, with a quick animation; Esc opens the menu (seed,
+  settings, quit).
+- Subtle camera shake at a gallop, with a setting to turn it off.
+- Gamepad rumble: light pulses on hoof strikes at a gallop and on landing jumps.
+- The horse can't die or get hurt: falls and deep water just stop or turn it.
 - Remappable controls (keyboard and gamepad) in settings.
 - Settings: resolution, vsync and three presets (low / medium / high: view distance,
   grass density, shadows).
@@ -193,6 +198,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Night? → Moonlit and readable.
 - [x] Wildlife reacts? → Yes.
 - [x] Idles? → Natural idles.
+- [x] Start? → Straight into the world, with a quick animation.
+- [x] Camera shake? → Subtle, with an off switch.
+- [x] Rumble? → Yes, with hoofbeats.
+- [x] Harm or death? → No.
 
 ## Risks and unknowns
 
@@ -241,3 +250,5 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 13: size and gait criteria, first session.
 - 2026-12-17: round 14: model via Blender Python, English only, rebinding, photo mode later.
 - 2026-12-17: round 15: day length, night, wildlife reactions, idles.
+- 2026-12-17: round 16: start animation, camera shake, rumble, no harm.
+- 2026-12-17: idea → ready
