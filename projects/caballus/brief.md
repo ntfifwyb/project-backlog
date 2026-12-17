@@ -42,7 +42,7 @@ the few where you play as a horse (see References) are not this specific game.
 
 - One open landscape to run free in: open grassland, think Mongolia (steppe).
 - The landscape is endless and procedural: generated as you run, never ends.
-- One fixed horse.
+- One fixed horse: a Mongolian horse (short, stocky, thick mane).
 - A day/night cycle: the sun moves through dawn, day, dusk and night.
 - Horse gaits (walk, trot, canter, gallop) that look and feel good, and a good camera.
 - No goals or objectives yet, and no stamina: the horse can gallop forever.
@@ -68,6 +68,10 @@ the few where you play as a horse (see References) are not this specific game.
 
 ### Later
 
+- More breeds (e.g. a tall, elegant Arabian/Andalusian-like horse), each hand-made. The
+  procedural gait adapts to each breed's proportions and speeds, so each moves differently.
+- Online co-op, small sessions, not massive servers. Players can form a herd, breed with
+  another player's horse (no scene for it) and have a foal.
 - Rain, snow, fog and storms.
 - Choice of coat colors for the horse.
 - Windows port (second OS), then others.
@@ -153,8 +157,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Mane and tail? → Simple physics.
 - [x] Sounds? → CC0 recordings.
 - [x] Terrain affects movement? → Yes.
-- [ ] Breed? → The user answered "different horses". To settle: several breeds to choose
-  from, and whether that is in the MVP (which says one fixed horse) or later.
+- [x] Breed? → Different horses, but one in the MVP: a Mongolian horse. Other breeds later.
+- [x] Do breeds move differently? → Yes, own proportions and speeds.
+- [x] Herd? → Later, through online co-op: breed with another player's horse (no scene)
+  and have a foal. Small sessions, not massive servers.
 
 ## Risks and unknowns
 
@@ -194,3 +200,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 8: free-orbit camera, real momentum, terrain features, natural jumps.
 - 2026-12-17: round 9: random seed, resume on launch, graphics presets, Makefile.
 - 2026-12-17: round 10: mane/tail physics, CC0 sounds, terrain affects movement; breed open.
+- 2026-12-17: round 11: Mongolian horse first, breeds later, online co-op with foals later.
