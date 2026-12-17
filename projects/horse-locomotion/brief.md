@@ -51,6 +51,12 @@ other games can drop in.
 - A small demo viewer with the reference horse, showing each gait side by side with real
   horse footage.
 - A Godot adapter (GDExtension) first.
+- Parametric horse build from day one: proportions (height, leg length, mass) drive gait
+  speeds and strides, so a pony and a Thoroughbred move differently.
+- Control: the game asks for a desired speed and heading; the library picks gaits and
+  transitions as a real horse would.
+- Terrain through a ground query callback: point in; ground height, normal and surface
+  type out.
 
 ### Later
 
@@ -83,6 +89,11 @@ other games can drop in.
   published gait data.
 - First engine adapter: Godot.
 - Budget per horse: ≤0.5 ms per frame and ≤16 MB on the development machine.
+- Comparison footage: public domain or CC0 only (e.g. Muybridge, Wikimedia Commons), so it
+  can ship in the public repo.
+- Parametric builds from day one.
+- Steering API: desired speed + heading.
+- Terrain API: a ground query callback.
 - Usage policy: allowed. A game-development library about horse movement; nothing in
   Anthropic's Usage Policy applies.
 
@@ -99,6 +110,10 @@ other games can drop in.
 - [x] How is realism shown? → Demo viewer, side by side with real footage, plus gait data.
 - [x] First adapter? → Godot.
 - [x] Runtime budget? → ≤0.5 ms and ≤16 MB per horse.
+- [x] Footage source? → Public domain / CC0 only.
+- [x] Different builds in v1? → Parametric from day one.
+- [x] How does a game steer? → Desired speed + heading.
+- [x] Terrain? → Ground query callback.
 - [ ] How is realistic motion produced? → The user asked for thorough research first
   (mocap and motion matching, physics and biomechanics, learned controllers); if it is
   unsatisfying, physics + biomechanics. Options:
@@ -125,3 +140,4 @@ other games can drop in.
 - 2026-12-17: round 1: name, engine-agnostic core, body and movement first, MIT.
 - 2026-12-17: round 2: riderless first, C, ituzaingostudio; motion approach pending research.
 - 2026-12-17: round 3: any rig, demo viewer, Godot first, per-horse budget.
+- 2026-12-17: round 4: PD/CC0 footage, parametric builds, speed+heading API, ground callback.
