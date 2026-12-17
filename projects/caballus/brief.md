@@ -6,7 +6,7 @@ updated: 2026-12-17
 owner: ituzaingostudio
 repo: ituzaingostudio/caballus
 tags: [game, 3d, horse]
-stack: []
+stack: [c, sdl3, opengl]
 effort:
 priority:
 ---
@@ -32,7 +32,9 @@ the few where you play as a horse (see References) are not this specific game.
 
 ## Success criteria *
 
-- [ ] (not yet set)
+- [ ] When running in the MVP landscape, the game uses under 256 MB of RAM.
+- [ ] When galloping across the landscape at 1080p, it holds a steady 60 fps on the
+  development machine (ThinkCentre M710q: i5-7400T, Intel HD 630 integrated graphics).
 
 ## Scope *
 
@@ -63,7 +65,9 @@ the few where you play as a horse (see References) are not this specific game.
 - Look: PS2/PS3 style: a simple base model with no complexities and realistic (photo)
   textures. Garry's Mod-like graphics are also acceptable. Full photorealism was dropped
   after research (see Risks).
-- Engine: own engine, not Godot or another existing engine.
+- Engine: own engine, not Godot or another existing engine. Written in C with SDL3 and
+  OpenGL 3.3 (Vulkan and pure assembly were considered and dropped).
+- Camera: third person, behind and above the horse.
 - Linux first.
 - Usage policy: allowed. An original game; nothing in Anthropic's Usage Policy applies.
 
@@ -74,9 +78,12 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Engine? → Own engine. The user asked about machine code: assembly or another
   low-level language. Tradeoffs to discuss.
 - [x] MVP? → Run free in one landscape, good gaits and camera, no goals.
-- [ ] Language for the own engine: assembly, C, or another low-level language
-  (C + raylib, C + SDL/OpenGL, Zig, Rust)?
-- [ ] Success criteria (e.g. RAM ceiling, frame rate on this machine, download size).
+- [x] Language for the own engine? → C with SDL3. Assembly was dropped: one engine per
+  CPU and OS, no real gain over a compiler.
+- [x] Graphics API? → OpenGL 3.3.
+- [x] RAM limit? → Under 256 MB.
+- [x] Frame rate? → Steady 60 fps at 1080p on this machine.
+- [x] Camera? → Third person.
 - [ ] Where the horse model, textures and animations come from (AI-generated, open
   datasets, hand-made).
 
@@ -106,3 +113,4 @@ the few where you play as a horse (see References) are not this specific game.
 
 - 2026-12-17: created.
 - 2026-12-17: round 1: name, look, own engine, MVP.
+- 2026-12-17: round 2: C + SDL3 + OpenGL 3.3, RAM and fps targets, camera.
