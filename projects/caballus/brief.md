@@ -61,6 +61,9 @@ the few where you play as a horse (see References) are not this specific game.
 - Resume where you left: on quit the game saves seed, position and time of day.
 - Settings: resolution, vsync and three presets (low / medium / high: view distance,
   grass density, shadows).
+- Mane and tail: simple physics (chains of bones swinging with speed and wind).
+- Terrain changes movement: slower uphill, careful downhill, splashing and slowing in
+  water, different hoof sounds per ground.
 - No HUD: nothing on screen while playing, just a pause menu.
 
 ### Later
@@ -97,6 +100,7 @@ the few where you play as a horse (see References) are not this specific game.
 - Gaits: procedural animation driven by real horse gait data (footfall timings), with foot
   placement on the terrain; not keyframed clips.
 - Textures: free CC0 photo textures (Poly Haven, ambientCG).
+- Sounds: CC0 recordings (e.g. Freesound CC0).
 - Asset and code licences allowed: CC0 / MIT (or equally permissive) only. No attribution
   or share-alike licences (so the Vienna Horse Data Collection is out).
 - Source: closed, private repo.
@@ -146,6 +150,11 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Saving? → Resume where you left (seed, position, time of day).
 - [x] Graphics settings? → Resolution, vsync, 3 presets.
 - [x] Build system? → Plain Makefile.
+- [x] Mane and tail? → Simple physics.
+- [x] Sounds? → CC0 recordings.
+- [x] Terrain affects movement? → Yes.
+- [ ] Breed? → The user answered "different horses". To settle: several breeds to choose
+  from, and whether that is in the MVP (which says one fixed horse) or later.
 
 ## Risks and unknowns
 
@@ -184,3 +193,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 7: private repo, free forever, static Linux binary, Windows next.
 - 2026-12-17: round 8: free-orbit camera, real momentum, terrain features, natural jumps.
 - 2026-12-17: round 9: random seed, resume on launch, graphics presets, Makefile.
+- 2026-12-17: round 10: mane/tail physics, CC0 sounds, terrain affects movement; breed open.
