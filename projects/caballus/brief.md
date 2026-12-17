@@ -76,6 +76,12 @@ the few where you play as a horse (see References) are not this specific game.
   OpenGL 3.3 (Vulkan and pure assembly were considered and dropped).
 - Camera: third person, behind and above the horse.
 - Linux first.
+- Horse model: built by hand (e.g. in Blender from reference photos), not AI-generated.
+- Gaits: procedural animation driven by real horse gait data (footfall timings), with foot
+  placement on the terrain; not keyframed clips.
+- Textures: free CC0 photo textures (Poly Haven, ambientCG).
+- Asset and code licences allowed: CC0 / MIT (or equally permissive) only. No attribution
+  or share-alike licences (so the Vienna Horse Data Collection is out).
 - Usage policy: allowed. An original game; nothing in Anthropic's Usage Policy applies.
 
 ## Open questions *
@@ -99,8 +105,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Speed control? → Shift up/down through gaits.
 - [x] Stamina? → None.
 - [x] Actions in the MVP? → Jump, rear, neigh.
-- [ ] Where the horse model, textures and animations come from (AI-generated, open
-  datasets, hand-made).
+- [x] Horse model? → Built by hand.
+- [x] Animation? → Procedural from real gait data.
+- [x] Textures? → CC0 photo textures.
+- [x] Licences? → CC0 / MIT only.
 
 ## Risks and unknowns
 
@@ -134,3 +142,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 2: C + SDL3 + OpenGL 3.3, RAM and fps targets, camera.
 - 2026-12-17: round 3: Mongolian steppe, endless procedural world, one horse, day/night.
 - 2026-12-17: round 4: input, gait shifting, no stamina, jump/rear/neigh.
+- 2026-12-17: round 5: hand-made model, procedural gaits, CC0 textures, CC0/MIT only.
