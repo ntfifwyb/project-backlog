@@ -57,6 +57,10 @@ the few where you play as a horse (see References) are not this specific game.
 - Jumps are over natural obstacles only: streams, fallen logs, low rocks, ditches.
 - Handling has real momentum: no turning on the spot at a gallop; wide arcs, leaning,
   slowing to turn sharply.
+- A new random world each launch; the seed can be typed in to revisit a world.
+- Resume where you left: on quit the game saves seed, position and time of day.
+- Settings: resolution, vsync and three presets (low / medium / high: view distance,
+  grass density, shadows).
 - No HUD: nothing on screen while playing, just a pause menu.
 
 ### Later
@@ -88,6 +92,7 @@ the few where you play as a horse (see References) are not this specific game.
 - Camera: third person, behind and above the horse, free orbit: it stays where the
   player puts it until they move it.
 - Linux first.
+- Build: plain Makefile.
 - Horse model: built by hand (e.g. in Blender from reference photos), not AI-generated.
 - Gaits: procedural animation driven by real horse gait data (footfall timings), with foot
   placement on the terrain; not keyframed clips.
@@ -137,6 +142,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Handling? → Real momentum.
 - [x] Terrain features? → Hills, streams, rocks, lakes.
 - [x] Jump obstacles? → Natural only.
+- [x] World seed? → New world each launch, seed can be entered.
+- [x] Saving? → Resume where you left (seed, position, time of day).
+- [x] Graphics settings? → Resolution, vsync, 3 presets.
+- [x] Build system? → Plain Makefile.
 
 ## Risks and unknowns
 
@@ -174,3 +183,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 6: nature sound only, birds and distant animals, wind, no HUD.
 - 2026-12-17: round 7: private repo, free forever, static Linux binary, Windows next.
 - 2026-12-17: round 8: free-orbit camera, real momentum, terrain features, natural jumps.
+- 2026-12-17: round 9: random seed, resume on launch, graphics presets, Makefile.
