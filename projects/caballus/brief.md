@@ -46,7 +46,8 @@ the few where you play as a horse (see References) are not this specific game.
 - One open landscape to run free in: open grassland, think Mongolia (steppe).
 - The landscape is endless and procedural: generated as you run, never ends.
 - One fixed horse: a Mongolian horse (short, stocky, thick mane).
-- A day/night cycle: the sun moves through dawn, day, dusk and night.
+- A day/night cycle: the sun moves through dawn, day, dusk and night. A full day lasts
+  about 24 minutes. Nights are moonlit and readable: dark blue, bright stars and moon.
 - Horse gaits (walk, trot, canter, gallop) that look and feel good, and a good camera.
 - No goals or objectives yet, and no stamina: the horse can gallop forever.
 - Controls: keyboard + mouse and gamepad from the start. Forward shifts up a gait (walk,
@@ -54,6 +55,9 @@ the few where you play as a horse (see References) are not this specific game.
 - Actions: jump over small obstacles, rear, neigh.
 - Sound: no music, only nature: hooves, breathing, wind, birds.
 - Life: birds (flocks rising from the grass) and distant animals as simple silhouettes.
+  They react: birds take off when you gallop near; distant animals turn and move off.
+- Idles when the player stops: grazing, drinking at water, head shakes, tail swishes,
+  lying down.
 - Weather: wind only; grass and mane move in it.
 - Terrain features: rolling hills, shallow streams to splash through, rock outcrops,
   small lakes.
@@ -185,6 +189,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Languages? → English only.
 - [x] Remappable controls? → Yes.
 - [x] Photo mode? → Later.
+- [x] Day length? → About 24 minutes.
+- [x] Night? → Moonlit and readable.
+- [x] Wildlife reacts? → Yes.
+- [x] Idles? → Natural idles.
 
 ## Risks and unknowns
 
@@ -232,3 +240,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 12: co-op 2-4 players, player-hosted, foal grows up, net-ready engine.
 - 2026-12-17: round 13: size and gait criteria, first session.
 - 2026-12-17: round 14: model via Blender Python, English only, rebinding, photo mode later.
+- 2026-12-17: round 15: day length, night, wildlife reactions, idles.
