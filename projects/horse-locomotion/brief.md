@@ -109,6 +109,12 @@ other games can drop in.
 - Reference horse model and rig: built by a Blender Python script Claude writes, from
   real proportions; CC0.
 - Separate from Caballus: Caballus keeps its own gait code.
+- Motion approach (after research): a procedural core driven by published equine gait
+  data (gait timing tables, Froude-number scaling across builds, per-joint pose curves, IK
+  for terrain), with two optional layers: physics tracking (stable PD, ragdoll fallback)
+  and a slot for a studio's own mocap (motion matching). No mocap ships with the library.
+- PFERD horse mocap is used only privately to check accuracy: never committed, only
+  numbers compared.
 - Packaging: a small C library (static/shared) with one public header and a plain Makefile.
 - Terrain API: a ground query callback.
 - Usage policy: allowed. A game-development library about horse movement; nothing in
@@ -142,16 +148,20 @@ other games can drop in.
 - [x] Web demo? → Yes, after the MVP (WebAssembly on Cloudflare).
 - [x] Platforms in v1? → Linux only first.
 - [x] Automated realism checks? → Gait data tests in local CI.
-- [ ] How is realistic motion produced? → The user asked for thorough research first
-  (mocap and motion matching, physics and biomechanics, learned controllers); if it is
-  unsatisfying, physics + biomechanics. Options:
-  - physics + biomechanics: simulated skeleton driven by published gait data;
-  - motion matching on horse mocap: closest to RDR2, needs a permissive dataset.
+- [x] How is realistic motion produced? → After research (refs/reports): a
+  biomechanics-driven procedural core with optional layers.
+- [x] Use PFERD? → Privately, for accuracy checks only; never committed.
+- [x] Ask dataset owners for permissive terms? → Not now.
 
 ## Risks and unknowns
 
 - RDR2's horses come from extensive motion capture of real horses and a large team;
   matching that alone, at $0, is the core risk.
+- No horse mocap can ship under MIT (PFERD, VAREN/SMAL, AI4Animation are non-commercial),
+  so realism rests on the procedural core; personality motion (idles, startles) is where
+  it most likely falls short of mocap.
+- Open joint-angle curves through a full stride are scarce (Clayton's work is paywalled);
+  PFERD checks and Muybridge plates may have to fill the gap.
 
 ## First session
 
@@ -160,6 +170,9 @@ other games can drop in.
 
 ## References
 
+- [Research report](refs/reports/Realistic%20horse%20locomotion%20approaches.md):
+  mocap, physics, learned and procedural approaches compared; notes in refs/research_notes/.
+- PFERD: https://celiali.github.io/PFERD (non-commercial; private checks only).
 - [Caballus brief](../caballus/brief.md): the arcade sibling; its research on horse motion
   data (PFERD, Vienna Horse Data Collection) and gait checks applies here too.
 
@@ -173,3 +186,4 @@ other games can drop in.
 - 2026-12-17: round 5: four gaits, secondary motion, C lib + header, natural idles.
 - 2026-12-17: round 6: C/SDL3 viewer, Blender-script model, first session, separate from Caballus.
 - 2026-12-17: round 7: web demo later, Linux only first, gait data tests.
+- 2026-12-17: research done; biomechanics core + layers, PFERD for private checks only.
