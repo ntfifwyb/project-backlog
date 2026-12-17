@@ -34,7 +34,10 @@ other games can drop in.
 
 ## Success criteria *
 
-- [ ] 
+- [ ] On the development machine (ThinkCentre M710q, i5-7400T), one horse costs at most
+  0.5 ms of CPU per frame and 16 MB of RAM.
+- [ ] In the demo viewer, each gait plays side by side with real horse footage and matches
+  published gait data (footfall order and timing).
 
 ## Scope *
 
@@ -42,11 +45,16 @@ other games can drop in.
 
 - Body and movement: gaits, transitions between them, turning, slopes, foot placement on
   the terrain, momentum, idles.
-
 - Riderless: the horse alone.
+- Drives any horse rig: developers map their skeleton's bones to the library's; a
+  reference horse rig ships as an example.
+- A small demo viewer with the reference horse, showing each gait side by side with real
+  horse footage.
+- A Godot adapter (GDExtension) first.
 
 ### Later
 
+- Unity and Unreal adapters.
 - A rider: rider input, mounting, rider posture following the horse.
 - Behaviour: a horse "mind" (spooking, temperament, herd following).
 
@@ -70,6 +78,11 @@ other games can drop in.
 - Open source under the MIT licence, public repo `ituzaingostudio/horse-locomotion`.
 - Core written in C.
 - Riderless first; rider support later.
+- Any rig through a bone mapping; a reference horse rig ships as an example.
+- Realism shown in a demo viewer, side by side with real footage, and checked against
+  published gait data.
+- First engine adapter: Godot.
+- Budget per horse: ≤0.5 ms per frame and ≤16 MB on the development machine.
 - Usage policy: allowed. A game-development library about horse movement; nothing in
   Anthropic's Usage Policy applies.
 
@@ -82,6 +95,10 @@ other games can drop in.
 - [x] Rider in the first version? → No, riderless first.
 - [x] Core language? → C.
 - [x] Repo owner? → ituzaingostudio.
+- [x] Which rigs? → Any, through a bone mapping; reference rig included.
+- [x] How is realism shown? → Demo viewer, side by side with real footage, plus gait data.
+- [x] First adapter? → Godot.
+- [x] Runtime budget? → ≤0.5 ms and ≤16 MB per horse.
 - [ ] How is realistic motion produced? → The user asked for thorough research first
   (mocap and motion matching, physics and biomechanics, learned controllers); if it is
   unsatisfying, physics + biomechanics. Options:
@@ -107,3 +124,4 @@ other games can drop in.
 - 2026-12-17: created, from the Caballus idea, aimed at pure realism as a reusable library.
 - 2026-12-17: round 1: name, engine-agnostic core, body and movement first, MIT.
 - 2026-12-17: round 2: riderless first, C, ituzaingostudio; motion approach pending research.
+- 2026-12-17: round 3: any rig, demo viewer, Godot first, per-horse budget.
