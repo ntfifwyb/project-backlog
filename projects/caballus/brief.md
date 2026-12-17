@@ -72,6 +72,8 @@ the few where you play as a horse (see References) are not this specific game.
   procedural gait adapts to each breed's proportions and speeds, so each moves differently.
 - Online co-op, small sessions, not massive servers. Players can form a herd, breed with
   another player's horse (no scene for it) and have a foal.
+  - 2 to 4 players per session; one player hosts, friends join (no server bills).
+  - The foal is an AI horse that grows up over time.
 - Rain, snow, fog and storms.
 - Choice of coat colors for the horse.
 - Windows port (second OS), then others.
@@ -100,6 +102,8 @@ the few where you play as a horse (see References) are not this specific game.
   player puts it until they move it.
 - Linux first.
 - Build: plain Makefile.
+- Network-ready from the MVP: fixed-step simulation and input-driven state, so co-op is an
+  addition, not a rewrite.
 - Horse model: built by hand (e.g. in Blender from reference photos), not AI-generated.
 - Gaits: procedural animation driven by real horse gait data (footfall timings), with foot
   placement on the terrain; not keyframed clips.
@@ -161,6 +165,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Do breeds move differently? → Yes, own proportions and speeds.
 - [x] Herd? → Later, through online co-op: breed with another player's horse (no scene)
   and have a foal. Small sessions, not massive servers.
+- [x] Co-op size? → 2 to 4 players.
+- [x] Hosting? → A player hosts.
+- [x] Foal? → An AI horse that grows up over time.
+- [x] Network-ready engine from the start? → Yes.
 
 ## Risks and unknowns
 
@@ -175,6 +183,9 @@ the few where you play as a horse (see References) are not this specific game.
 
 - Endless procedural terrain needs streaming (generate and free chunks as you run) from
   day one, inside the 256 MB RAM budget.
+
+- A foal that grows up over time needs state that persists across sessions; where it is
+  stored (host's save file?) is not settled.
 
 ## First session
 
@@ -201,3 +212,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 9: random seed, resume on launch, graphics presets, Makefile.
 - 2026-12-17: round 10: mane/tail physics, CC0 sounds, terrain affects movement; breed open.
 - 2026-12-17: round 11: Mongolian horse first, breeds later, online co-op with foals later.
+- 2026-12-17: round 12: co-op 2-4 players, player-hosted, foal grows up, net-ready engine.
