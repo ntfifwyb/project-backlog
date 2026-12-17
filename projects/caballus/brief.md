@@ -40,12 +40,16 @@ the few where you play as a horse (see References) are not this specific game.
 
 ### Must (MVP)
 
-- One open landscape to run free in.
+- One open landscape to run free in: open grassland, think Mongolia (steppe).
+- The landscape is endless and procedural: generated as you run, never ends.
+- One fixed horse.
+- A day/night cycle: the sun moves through dawn, day, dusk and night.
 - Horse gaits (walk, trot, canter, gallop) that look and feel good, and a good camera.
 - No goals or objectives yet.
 
 ### Later
 
+- Choice of coat colors for the horse.
 - Ports to other operating systems.
 
 ### Not doing
@@ -84,6 +88,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] RAM limit? → Under 256 MB.
 - [x] Frame rate? → Steady 60 fps at 1080p on this machine.
 - [x] Camera? → Third person.
+- [x] Landscape? → Open grassland, think Mongolia.
+- [x] World size? → Endless, procedural.
+- [x] Horse appearance? → One fixed horse in the MVP.
+- [x] Time of day? → Day/night cycle.
 - [ ] Where the horse model, textures and animations come from (AI-generated, open
   datasets, hand-made).
 
@@ -97,6 +105,9 @@ the few where you play as a horse (see References) are not this specific game.
   whether it "feels like a horse".
 - Open horse motion data: PFERD (licence to check), Vienna Horse Data Collection
   (CC BY-SA 3.0, share-alike applies to derivatives).
+
+- Endless procedural terrain needs streaming (generate and free chunks as you run) from
+  day one, inside the 256 MB RAM budget.
 
 ## First session
 
@@ -114,3 +125,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: created.
 - 2026-12-17: round 1: name, look, own engine, MVP.
 - 2026-12-17: round 2: C + SDL3 + OpenGL 3.3, RAM and fps targets, camera.
+- 2026-12-17: round 3: Mongolian steppe, endless procedural world, one horse, day/night.
