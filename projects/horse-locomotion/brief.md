@@ -1,6 +1,6 @@
 ---
 title: Horse Locomotion
-status: idea
+status: ready
 created: 2026-12-17
 updated: 2026-12-17
 owner: ituzaingostudio
@@ -187,3 +187,4 @@ other games can drop in.
 - 2026-12-17: round 6: C/SDL3 viewer, Blender-script model, first session, separate from Caballus.
 - 2026-12-17: round 7: web demo later, Linux only first, gait data tests.
 - 2026-12-17: research done; biomechanics core + layers, PFERD for private checks only.
+- 2026-12-17: idea → ready
