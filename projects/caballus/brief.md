@@ -58,7 +58,7 @@ the few where you play as a horse (see References) are not this specific game.
 
 - Rain, snow, fog and storms.
 - Choice of coat colors for the horse.
-- Ports to other operating systems.
+- Windows port (second OS), then others.
 
 ### Not doing
 
@@ -87,6 +87,10 @@ the few where you play as a horse (see References) are not this specific game.
 - Textures: free CC0 photo textures (Poly Haven, ambientCG).
 - Asset and code licences allowed: CC0 / MIT (or equally permissive) only. No attribution
   or share-alike licences (so the Vienna Horse Data Collection is out).
+- Source: closed, private repo.
+- Price: free forever.
+- Linux release: a single static binary plus data, in one tarball.
+- Second OS: Windows, cross-compiled from Linux and tested with `win-sandbox`.
 - Usage policy: allowed. An original game; nothing in Anthropic's Usage Policy applies.
 
 ## Open questions *
@@ -118,6 +122,10 @@ the few where you play as a horse (see References) are not this specific game.
 - [x] Other life? → Birds and distant animals.
 - [x] Weather? → Wind only in the MVP.
 - [x] HUD? → None.
+- [x] Source code? → Closed, private repo.
+- [x] Price? → Free forever.
+- [x] Linux packaging? → Single static binary + data.
+- [x] Second OS? → Windows.
 
 ## Risks and unknowns
 
@@ -153,3 +161,4 @@ the few where you play as a horse (see References) are not this specific game.
 - 2026-12-17: round 4: input, gait shifting, no stamina, jump/rear/neigh.
 - 2026-12-17: round 5: hand-made model, procedural gaits, CC0 textures, CC0/MIT only.
 - 2026-12-17: round 6: nature sound only, birds and distant animals, wind, no HUD.
+- 2026-12-17: round 7: private repo, free forever, static Linux binary, Windows next.
