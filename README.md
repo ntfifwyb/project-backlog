@@ -35,11 +35,10 @@ _template/   brief.md (the template) and EXAMPLE.md (a finished brief)
 Rebuilt by `backlog index`; don't edit by hand.
 
 <!-- backlog:index:start -->
-### Ready (7)
+### Ready (6)
 
 | Project | Summary | Tags | Pri | Effort | Updated |
 |---|---|---|---|---|---|
-| [goose](projects/goose/brief.md) | Goose is the owner's Forge 1.20.1 Minecraft modpack (about 220 mods: Create, Mekanism, AE2, Ad Astra, Ice and… | minecraft, modpack, game | 1 | L | 2026-12-20 |
 | [antclny](projects/antclny/brief.md) | An ant colony simulation that runs as a webpage, made to be watched. | simulation, web |  |  | 2026-11-11 |
 | [caballus](projects/caballus/brief.md) | A videogame about horses where you are a horse; you don't ride one. | game, 3d, horse |  |  | 2026-12-17 |
 | [file-converter](projects/file-converter/brief.md) | A general file converter (an ffmpeg wrapper "or whatever" does the job) that converts files to other formats,… | converter, ffmpeg, downloader, desktop, web |  |  | 2026-11-11 |
@@ -53,12 +52,13 @@ Rebuilt by `backlog index`; don't edit by hand.
 |---|---|---|---|---|---|
 | [vehicle-telemetry-decoder](projects/vehicle-telemetry-decoder/brief.md) | A tool the user will actually use on their own car: a device plugged into the car sends its raw data to an ap… | automotive, obd-ii, mobile |  |  | 2026-11-11 |
 
-### Started (15)
+### Started (16)
 
 | Project | Repo | Summary | Started |
 |---|---|---|---|
 | [development-statistics](started/development-statistics.md) | [verticillum/development-statistics](https://github.com/verticillum/development-statistics) | A terminal command, in the style of `autopilot` in claude-toolkit, that shows a comprehensive list of the user's stats on Claude, GitHub, or development in general: cost usage (even on a subscription, where there is no bill), tokens, and so on. | 2026-11-26 |
 | [diplomatic-vat-refund](started/diplomatic-vat-refund.md) | [ntfifwyb/diplomatic-vat-refund](https://github.com/ntfifwyb/diplomatic-vat-refund) | Automate as much as possible of the VAT reimbursement process for diplomatic entities in Germany (missions and their members, who reclaim VAT from the Bundeszentralamt für Steuern, BZSt). | 2026-11-05 |
+| [goose](started/goose.md) | [prsnlmc/goose](https://github.com/prsnlmc/goose) | Goose is the owner's Forge 1.20.1 Minecraft modpack (about 220 mods: Create, Mekanism, AE2, Ad Astra, Ice and Fire, MineColonies and more), played co-op with their partner. | 2026-12-20 |
 | [higher-dimensions](started/higher-dimensions.md) | [instructional-pages/higher-dimensions](https://github.com/instructional-pages/higher-dimensions) | A public, browser-based course for properly learning how dimensions work: 4D first, then 5D, 6D and beyond. | 2026-10-27 |
 | [horse-locomotion](started/horse-locomotion.md) | [ituzaingostudio/horse-locomotion](https://github.com/ituzaingostudio/horse-locomotion) | Not a game: a reusable, plug-and-play library that gives any game a horse that moves with pure realism, think the horses of Red Dead Redemption 2. | 2026-12-17 |
 | [inpdcmprssr](started/inpdcmprssr.md) | [cmprssd/inpdcmprssr](https://github.com/cmprssd/inpdcmprssr) | A tool that extracts a compressed file and deletes the parts of it it has already read as it goes, so extracting doesn't need disk space for both the archive and its output. | 2026-11-26 |
