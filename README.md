@@ -35,10 +35,11 @@ _template/   brief.md (the template) and EXAMPLE.md (a finished brief)
 Rebuilt by `backlog index`; don't edit by hand.
 
 <!-- backlog:index:start -->
-### Ready (6)
+### Ready (7)
 
 | Project | Summary | Tags | Pri | Effort | Updated |
 |---|---|---|---|---|---|
+| [goose](projects/goose/brief.md) | Goose is the owner's Forge 1.20.1 Minecraft modpack (about 220 mods: Create, Mekanism, AE2, Ad Astra, Ice and… | minecraft, modpack, game | 1 | L | 2026-12-20 |
 | [antclny](projects/antclny/brief.md) | An ant colony simulation that runs as a webpage, made to be watched. | simulation, web |  |  | 2026-11-11 |
 | [caballus](projects/caballus/brief.md) | A videogame about horses where you are a horse; you don't ride one. | game, 3d, horse |  |  | 2026-12-17 |
 | [file-converter](projects/file-converter/brief.md) | A general file converter (an ffmpeg wrapper "or whatever" does the job) that converts files to other formats,… | converter, ffmpeg, downloader, desktop, web |  |  | 2026-11-11 |
