@@ -37,16 +37,23 @@ References.
 
 ### Must (MVP)
 
-- Real cat breeds that look right. Each breed is its own creature that spawns in the world,
+- About 10 real cat breeds that look right, covering the main body types. Each breed is its own creature that spawns in the world,
   to be found and tamed directly.
+- A few original models, one per body type (slim, stocky, long-haired, short-legged...), with
+  size, ears, tail and coat set per breed. A new breed needs no Java.
+- Each breed spawns in biomes that fit its origin or coat.
+- Two breeds can have kittens: each is randomly one parent's breed, with a coat from either.
 
 ### Later
 
+- More breeds.
 - Training and talents, cat-like: built on what cats do (hunting, stealth, climbing, night
   sight, scaring creepers, bringing gifts), not a copy of the dog talents.
 
 ### Not doing
 
+- Mixed-breed kittens that combine both parents' traits.
+- A separately sculpted model for every breed.
 - Publishing on CurseForge or Modrinth.
 
 ## Constraints
@@ -73,6 +80,10 @@ References.
 - [x] How do cats relate to Minecraft's own cat? → Each breed is its own creature in the world.
 - [x] What should talents feel like? → Cat-like, not a mirror of the dog talents.
 - [x] Version and loader? → NeoForge 1.21.1.
+- [x] How many breeds first? → About 10.
+- [x] How different are the models? → Shared body types with settings per breed.
+- [x] Where do breeds spawn? → In matching biomes.
+- [x] Kittens of two breeds? → One parent's breed, at random.
 
 ## Risks and unknowns
 
@@ -93,3 +104,4 @@ References.
 
 - 2026-12-26: created.
 - 2026-12-26: round 1: first version, creatures, talents, version and loader.
+- 2026-12-26: round 2: breed count, models, spawning, kittens.
