@@ -1,8 +1,8 @@
 ---
 title: Felis Catus
-status: idea
+status: ready
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 owner: ntfifwyb
 repo:
 tags: [minecraft, mod, game, cats]
@@ -66,6 +66,8 @@ References.
 ### Later
 
 - More breeds.
+- An in-game book with each breed's origin and info, so the player learns a thing or two. Its
+  facts come from the research.
 - Training and talents, cat-like: built on what cats do (hunting, stealth, climbing, night
   sight, scaring creepers, bringing gifts), not a copy of the dog talents.
 
@@ -118,7 +120,7 @@ References.
 - [x] What can the website change? → Coats, spawn rate, biomes and health per breed.
 - [x] Sounds? → Real recordings; not from YouTube without permission (see Constraints).
 - [x] Repo? → prsnlmc, public, with a progress page like nfsh's.
-- [ ] Is the research list (refs/research-list.md) complete?
+- [x] Is the research list (refs/research-list.md) complete? → Yes, as written.
 
 ## Risks and unknowns
 
@@ -152,3 +154,5 @@ References.
 - 2026-12-26: round 4: default for Minecraft's cats, art style, coats, website timing.
 - 2026-12-26: round 5: renamed from Better Cats, website settings, sounds, repo, progress page;
   extensive research becomes the first task.
+- 2026-12-27: research list approved; in-game breed book added under Later.
+- 2026-12-27: idea → ready
