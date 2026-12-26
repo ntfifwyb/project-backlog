@@ -51,7 +51,13 @@ References.
 - Two breeds can have kittens: each is randomly one parent's breed, with a coat from either.
 - Behaviour like Minecraft's cat: tamed with fish, sits, follows, scares creepers and
   phantoms, brings gifts.
-- What happens to Minecraft's own cats is an option on the website's configuration page.
+- What happens to Minecraft's own cats is an option on the website's configuration page: keep
+  them (the default), or have the mod's breeds take the place of newly spawning ones.
+- 3 to 5 real coats per breed, mostly made by recolouring shared patterns.
+- Art close to Minecraft: blocky models and pixel textures at its own level of detail, with
+  shapes that show the breed.
+- The jar-building website, built after the 10 breeds work in a full jar; it completes the
+  first release.
 
 ### Later
 
@@ -94,8 +100,11 @@ References.
 - [x] Where do breeds spawn? → In matching biomes.
 - [x] Kittens of two breeds? → One parent's breed, at random.
 - [x] Which breeds first? → The 10 listed under Must, chosen for the widest variety.
-- [x] What happens to Minecraft's own cats? → An option on the website.
+- [x] What happens to Minecraft's own cats? → An option on the website; keeping them is the default.
 - [x] Behaviour before talents? → Like Minecraft's cat.
+- [x] Art style? → Close to Minecraft.
+- [x] Coats per breed? → 3 to 5.
+- [x] When does the website come? → After the mod works, within the first release.
 
 ## Risks and unknowns
 
@@ -118,3 +127,4 @@ References.
 - 2026-12-26: round 1: first version, creatures, talents, version and loader.
 - 2026-12-26: round 2: breed count, models, spawning, kittens.
 - 2026-12-26: round 3: the 10 breeds, Minecraft's own cats, behaviour, success criteria.
+- 2026-12-26: round 4: default for Minecraft's cats, art style, coats, website timing.
