@@ -50,7 +50,7 @@ Rebuilt by `backlog index`; don't edit by hand.
 
 | Project | Summary | Tags | Pri | Effort | Updated |
 |---|---|---|---|---|---|
-| [better-cats](projects/better-cats/brief.md) | A Minecraft mod: "think Better Dogs Next, but cats". | minecraft, mod, game, cats |  |  | 2026-12-26 |
+| [felis-catus](projects/felis-catus/brief.md) | A Minecraft mod: "think Better Dogs Next, but cats". | minecraft, mod, game, cats |  |  | 2026-12-26 |
 | [vehicle-telemetry-decoder](projects/vehicle-telemetry-decoder/brief.md) | A tool the user will actually use on their own car: a device plugged into the car sends its raw data to an ap… | automotive, obd-ii, mobile |  |  | 2026-11-11 |
 
 ### Started (16)

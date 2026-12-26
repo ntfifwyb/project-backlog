@@ -1,5 +1,5 @@
 ---
-title: Better Cats
+title: Felis Catus
 status: idea
 created: 2026-12-26
 updated: 2026-12-26
@@ -11,7 +11,7 @@ effort:
 priority:
 ---
 
-# Better Cats
+# Felis Catus
 
 ## Summary *
 
@@ -59,6 +59,10 @@ References.
 - The jar-building website, built after the 10 breeds work in a full jar; it completes the
   first release.
 
+- On the website, per breed: coats included, spawn rate, biomes and health.
+- Cat sounds from real recordings.
+- A progress page like nfsh's.
+
 ### Later
 
 - More breeds.
@@ -79,9 +83,15 @@ References.
   other people's code and art are not. Original code, models, textures and sounds only.
 - Better Dogs is all rights reserved. Doggy Talents Next is only partly LGPL: its own
   talents, skin system, models and textures are copyrighted. Copy nothing from either.
+- No sounds taken from YouTube videos: they are other people's recordings, and copying them
+  without permission is outside Anthropic's Usage Policy (third-party IP). Use recordings that
+  are freely licensed, made by the owner, or used with the creator's permission, and record
+  each one's source and licence.
 
 ## Decided
 
+- Name: Felis Catus. Repo: `prsnlmc/felis-catus`, public.
+- Research comes first, and is extensive.
 - Personal project; the mod's own website is the only download.
 - Custom jar built in the browser: pick content, tune numbers, choose among tested
   behaviour types.
@@ -90,7 +100,7 @@ References.
 
 ## Open questions *
 
-- [ ] Name? "Better Cats" (`better-cats`) is a working name suggested by Claude.
+- [x] Name? → Felis Catus (`felis-catus`).
 - [x] What is in the first version? → Breeds only; training comes later.
 - [x] How do cats relate to Minecraft's own cat? → Each breed is its own creature in the world.
 - [x] What should talents feel like? → Cat-like, not a mirror of the dog talents.
@@ -105,13 +115,25 @@ References.
 - [x] Art style? → Close to Minecraft.
 - [x] Coats per breed? → 3 to 5.
 - [x] When does the website come? → After the mod works, within the first release.
+- [x] What can the website change? → Coats, spawn rate, biomes and health per breed.
+- [x] Sounds? → Real recordings; not from YouTube without permission (see Constraints).
+- [x] Repo? → prsnlmc, public, with a progress page like nfsh's.
+- [ ] Is the research list (refs/research-list.md) complete?
 
 ## Risks and unknowns
 
 - Real breeds need original models and textures, probably the largest part of the work.
 
+## First session
+
+- The research, by `refs/research-list.md`: a sourced profile of each breed, plus the
+  sections on all cats and on the mod.
+
 ## References
 
+- `refs/research-list.md`: what the first task researches.
+- [nfsh](https://github.com/cmprssd/nfsh): model for the progress page
+  (`scripts/progress_page.py`, `scripts/publish-progress.sh`; published on Cloudflare).
 - [Doggy Talents Next](https://modrinth.com/mod/doggy-talents-next): the training and care half.
 - [Better Dogs X Doggy Talents Next](https://modrinth.com/mod/JT2UVYcB): the breeds half.
 - [Pet Pal Cat](https://www.curseforge.com/minecraft/mc-mods/petpalcat),
@@ -128,3 +150,5 @@ References.
 - 2026-12-26: round 2: breed count, models, spawning, kittens.
 - 2026-12-26: round 3: the 10 breeds, Minecraft's own cats, behaviour, success criteria.
 - 2026-12-26: round 4: default for Minecraft's cats, art style, coats, website timing.
+- 2026-12-26: round 5: renamed from Better Cats, website settings, sounds, repo, progress page;
+  extensive research becomes the first task.
