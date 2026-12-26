@@ -37,11 +37,13 @@ References.
 
 ### Must (MVP)
 
-- 
+- Real cat breeds that look right. Each breed is its own creature that spawns in the world,
+  to be found and tamed directly.
 
 ### Later
 
-- 
+- Training and talents, cat-like: built on what cats do (hunting, stealth, climbing, night
+  sight, scaring creepers, bringing gifts), not a copy of the dog talents.
 
 ### Not doing
 
@@ -61,11 +63,16 @@ References.
 - Personal project; the mod's own website is the only download.
 - Custom jar built in the browser: pick content, tune numbers, choose among tested
   behaviour types.
+- NeoForge 1.21.1 first. It won't run in the owner's goose pack (Forge 1.20.1).
 - No shared framework until a second mod needs it.
 
 ## Open questions *
 
 - [ ] Name? "Better Cats" (`better-cats`) is a working name suggested by Claude.
+- [x] What is in the first version? → Breeds only; training comes later.
+- [x] How do cats relate to Minecraft's own cat? → Each breed is its own creature in the world.
+- [x] What should talents feel like? → Cat-like, not a mirror of the dog talents.
+- [x] Version and loader? → NeoForge 1.21.1.
 
 ## Risks and unknowns
 
@@ -85,3 +92,4 @@ References.
 ## Log
 
 - 2026-12-26: created.
+- 2026-12-26: round 1: first version, creatures, talents, version and loader.
