@@ -31,18 +31,27 @@ References.
 
 ## Success criteria *
 
-- [ ] 
+- [ ] When any one breed's files are deleted from the finished jar, the game still starts and
+  the other breeds still spawn.
+- [ ] In a new world, every breed spawns naturally in its listed biomes, shown by an
+  automated spawn test.
+- [ ] 100 of the mod's cats cost no more server time per tick than 100 Minecraft cats, within
+  the spread of repeated runs.
 
 ## Scope *
 
 ### Must (MVP)
 
-- About 10 real cat breeds that look right, covering the main body types. Each breed is its own creature that spawns in the world,
+- 10 real cat breeds that look right: Sphynx, Maine Coon, Persian, Siamese, Munchkin, Bengal,
+  Scottish Fold, Norwegian Forest, British Shorthair, Devon Rex. Each breed is its own creature that spawns in the world,
   to be found and tamed directly.
 - A few original models, one per body type (slim, stocky, long-haired, short-legged...), with
   size, ears, tail and coat set per breed. A new breed needs no Java.
 - Each breed spawns in biomes that fit its origin or coat.
 - Two breeds can have kittens: each is randomly one parent's breed, with a coat from either.
+- Behaviour like Minecraft's cat: tamed with fish, sits, follows, scares creepers and
+  phantoms, brings gifts.
+- What happens to Minecraft's own cats is an option on the website's configuration page.
 
 ### Later
 
@@ -84,6 +93,9 @@ References.
 - [x] How different are the models? → Shared body types with settings per breed.
 - [x] Where do breeds spawn? → In matching biomes.
 - [x] Kittens of two breeds? → One parent's breed, at random.
+- [x] Which breeds first? → The 10 listed under Must, chosen for the widest variety.
+- [x] What happens to Minecraft's own cats? → An option on the website.
+- [x] Behaviour before talents? → Like Minecraft's cat.
 
 ## Risks and unknowns
 
@@ -105,3 +117,4 @@ References.
 - 2026-12-26: created.
 - 2026-12-26: round 1: first version, creatures, talents, version and loader.
 - 2026-12-26: round 2: breed count, models, spawning, kittens.
+- 2026-12-26: round 3: the 10 breeds, Minecraft's own cats, behaviour, success criteria.
